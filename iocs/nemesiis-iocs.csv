@@ -1,0 +1,80 @@
+type,value,confidence,description,first_seen,last_seen,count,status_200,status_404,status_400,status_500,status_301,vector,provider
+ipv4,107.189.10.95,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T23:08:53Z,2026-12-10T13:41:36Z,2382,12,2341,8,14,6,nemesiis,
+ipv4,192.255.143.54,medium,NemesIIS exploit attempt,2026-12-09T02:14:05Z,2026-12-10T11:24:54Z,2027,0,2026,1,0,0,nemesiis,
+ipv4,16.4.23.212,medium,NemesIIS exploit attempt,2026-12-09T07:07:39Z,2026-12-09T08:08:09Z,1464,0,0,0,0,1464,nemesiis,
+ipv4,202.79.161.61,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T06:08:35Z,2026-12-09T20:42:33Z,1178,18,1116,18,18,6,nemesiis,
+ipv4,77.216.7.152,medium,NemesIIS exploit attempt,2026-12-10T07:25:56Z,2026-12-10T07:53:31Z,296,0,296,0,0,0,nemesiis,
+ipv4,107.174.228.78,medium,NemesIIS exploit attempt,2026-12-09T04:57:11Z,2026-12-10T14:37:36Z,239,0,125,0,0,114,nemesiis,
+ipv4,198.44.7.79,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-10T01:15:48Z,2026-12-10T01:24:50Z,186,40,146,0,0,0,nemesiis,
+ipv4,18.167.116.121,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T17:57:04Z,2026-12-10T11:02:33Z,119,1,0,8,78,29,nemesiis,AWS
+ipv4,198.44.24.232,medium,NemesIIS exploit attempt,2026-12-10T08:30:09Z,2026-12-10T13:23:49Z,118,0,118,0,0,0,nemesiis,
+ipv4,185.177.72.45,medium,NemesIIS exploit attempt,2026-12-10T02:23:05Z,2026-12-10T04:17:29Z,92,0,92,0,0,0,nemesiis,
+ipv4,58.152.26.104,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-10T01:03:05Z,2026-12-10T14:24:43Z,85,2,0,42,40,0,nemesiis,
+ipv4,103.171.44.194,medium,NemesIIS exploit attempt,2026-12-10T04:56:41Z,2026-12-11T04:57:32Z,67,0,0,44,22,0,nemesiis,
+ipv4,74.0.32.38,medium,NemesIIS exploit attempt,2026-12-10T12:39:08Z,2026-12-10T12:39:46Z,63,0,0,0,0,63,nemesiis,
+ipv4,84.247.176.57,medium,NemesIIS exploit attempt,2026-12-09T11:54:19Z,2026-12-10T10:06:05Z,63,0,63,0,0,0,nemesiis,
+ipv4,107.175.172.60,medium,NemesIIS exploit attempt,2026-12-10T11:23:00Z,2026-12-10T11:23:41Z,59,0,59,0,0,0,nemesiis,
+ipv4,149.104.111.81,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T21:40:36Z,2026-12-10T15:46:28Z,47,11,0,0,22,0,nemesiis,
+ipv4,45.196.221.93,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-10T10:11:18Z,2026-12-11T04:04:31Z,47,18,2,12,11,0,nemesiis,
+ipv4,2.24.107.137,medium,NemesIIS exploit attempt,2026-12-10T04:53:02Z,2026-12-10T04:53:12Z,46,0,46,0,0,0,nemesiis,
+ipv4,65.109.31.102,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T22:19:40Z,2026-12-10T05:00:42Z,42,3,21,0,18,0,nemesiis,Hetzner
+ipv4,167.99.130.174,medium,NemesIIS exploit attempt,2026-12-10T14:54:20Z,2026-12-10T15:29:24Z,36,0,0,0,36,0,nemesiis,DigitalOcean
+ipv4,159.65.90.60,medium,NemesIIS exploit attempt,2026-12-09T08:19:26Z,2026-12-09T18:50:37Z,35,0,31,4,0,0,nemesiis,DigitalOcean
+ipv4,72.60.114.212,medium,NemesIIS exploit attempt,2026-12-10T10:15:47Z,2026-12-10T10:15:55Z,35,0,35,0,0,0,nemesiis,
+ipv4,216.108.228.39,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T08:33:13Z,2026-12-10T06:40:50Z,30,1,12,1,8,8,nemesiis,
+ipv4,195.201.167.201,medium,NemesIIS exploit attempt,2026-12-10T03:26:20Z,2026-12-10T03:26:53Z,29,0,29,0,0,0,nemesiis,Hetzner
+ipv4,103.142.130.3,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T14:01:31Z,2026-12-10T03:11:07Z,25,2,8,3,5,6,nemesiis,
+ipv4,61.154.29.149,medium,NemesIIS exploit attempt + IIS2Bleed trace.axd,2026-12-09T11:21:10Z,2026-12-10T00:21:14Z,25,0,0,15,0,9,nemesiis,
+ipv4,134.209.214.41,medium,NemesIIS exploit attempt,2026-12-09T11:50:31Z,2026-12-09T18:50:28Z,24,0,23,1,0,0,nemesiis,DigitalOcean
+ipv4,151.247.8.139,medium,NemesIIS exploit attempt,2026-12-10T02:15:48Z,2026-12-10T04:32:30Z,24,0,0,4,0,20,nemesiis,
+ipv4,206.245.165.128,medium,NemesIIS exploit attempt,2026-12-09T13:01:38Z,2026-12-09T13:02:09Z,24,0,24,0,0,0,nemesiis,
+ipv4,103.142.130.8,medium,NemesIIS exploit attempt,2026-12-09T14:01:31Z,2026-12-09T16:51:25Z,23,0,6,2,6,9,nemesiis,
+ipv4,103.142.130.5,medium,NemesIIS exploit attempt,2026-12-09T14:01:31Z,2026-12-10T05:51:25Z,22,0,3,4,7,7,nemesiis,
+ipv4,103.142.130.7,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T14:01:30Z,2026-12-09T16:51:25Z,22,1,6,4,7,4,nemesiis,
+ipv4,191.101.130.216,medium,NemesIIS exploit attempt,2026-12-10T10:42:24Z,2026-12-10T10:42:28Z,22,0,22,0,0,0,nemesiis,
+ipv4,103.142.130.4,medium,NemesIIS exploit attempt,2026-12-09T14:01:30Z,2026-12-09T16:51:25Z,21,0,6,4,5,6,nemesiis,
+ipv4,129.227.90.246,medium,NemesIIS exploit attempt,2026-12-09T09:32:15Z,2026-12-09T09:33:09Z,21,0,21,0,0,0,nemesiis,
+ipv4,103.142.130.6,medium,NemesIIS exploit attempt,2026-12-09T14:01:30Z,2026-12-09T16:51:25Z,20,0,6,3,6,5,nemesiis,
+ipv4,137.184.195.44,medium,NemesIIS exploit attempt,2026-12-09T08:19:26Z,2026-12-09T18:50:08Z,20,0,17,3,0,0,nemesiis,DigitalOcean
+ipv4,178.62.196.82,medium,NemesIIS exploit attempt,2026-12-09T08:19:27Z,2026-12-09T15:48:54Z,20,0,19,1,0,0,nemesiis,DigitalOcean
+ipv4,20.106.33.178,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-10T06:55:05Z,2026-12-10T06:55:26Z,20,6,0,0,14,0,nemesiis,Azure
+ipv4,104.248.132.124,medium,NemesIIS exploit attempt,2026-12-10T12:36:14Z,2026-12-10T12:36:19Z,18,0,18,0,0,0,nemesiis,DigitalOcean
+ipv4,138.197.184.178,medium,NemesIIS exploit attempt,2026-12-10T07:21:42Z,2026-12-10T07:21:47Z,18,0,18,0,0,0,nemesiis,DigitalOcean
+ipv4,138.68.72.87,medium,NemesIIS exploit attempt,2026-12-10T12:36:52Z,2026-12-10T12:36:56Z,18,0,18,0,0,0,nemesiis,DigitalOcean
+ipv4,139.59.128.58,medium,NemesIIS exploit attempt,2026-12-10T12:31:15Z,2026-12-10T12:31:19Z,18,0,18,0,0,0,nemesiis,DigitalOcean
+ipv4,164.92.251.125,medium,NemesIIS exploit attempt,2026-12-10T05:19:13Z,2026-12-10T05:19:23Z,18,0,18,0,0,0,nemesiis,DigitalOcean
+ipv4,103.142.130.2,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T14:01:31Z,2026-12-09T16:51:25Z,16,1,3,1,6,5,nemesiis,
+ipv4,143.110.248.102,medium,NemesIIS exploit attempt,2026-12-09T11:50:36Z,2026-12-09T18:50:18Z,15,0,14,1,0,0,nemesiis,DigitalOcean
+ipv4,112.22.248.49,medium,NemesIIS exploit attempt,2026-12-10T14:45:21Z,2026-12-10T14:45:38Z,12,0,12,0,0,0,nemesiis,
+ipv4,162.243.114.228,medium,NemesIIS exploit attempt,2026-12-09T08:19:27Z,2026-12-09T08:20:02Z,12,0,12,0,0,0,nemesiis,DigitalOcean
+ipv4,178.128.46.165,medium,NemesIIS exploit attempt,2026-12-09T14:14:13Z,2026-12-09T18:50:24Z,12,0,12,0,0,0,nemesiis,DigitalOcean
+ipv4,159.223.33.120,medium,NemesIIS exploit attempt,2026-12-09T11:50:50Z,2026-12-09T15:48:22Z,7,0,5,2,0,0,nemesiis,DigitalOcean
+ipv4,157.254.222.237,medium,NemesIIS exploit attempt,2026-12-10T02:01:38Z,2026-12-10T02:01:41Z,6,0,6,0,0,0,nemesiis,
+ipv4,64.227.158.5,medium,NemesIIS exploit attempt,2026-12-09T15:46:45Z,2026-12-09T15:48:35Z,6,0,6,0,0,0,nemesiis,DigitalOcean
+ipv4,69.67.151.204,medium,NemesIIS exploit attempt,2026-12-10T03:45:01Z,2026-12-10T03:45:55Z,6,0,6,0,0,0,nemesiis,
+ipv4,134.209.196.5,medium,NemesIIS exploit attempt,2026-12-09T08:19:27Z,2026-12-09T08:19:52Z,5,0,5,0,0,0,nemesiis,DigitalOcean
+ipv4,45.56.75.9,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-10T14:42:19Z,2026-12-10T14:42:22Z,5,1,0,0,4,0,nemesiis,Linode
+ipv4,61.245.10.210,medium,NemesIIS exploit attempt,2026-12-10T11:20:08Z,2026-12-10T11:21:16Z,4,0,0,0,4,0,nemesiis,
+ipv4,163.245.209.122,medium,NemesIIS exploit attempt,2026-12-08T21:42:49Z,2026-12-08T21:42:52Z,3,0,3,0,0,0,nemesiis,
+ipv4,211.167.49.80,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T12:52:37Z,2026-12-09T12:52:43Z,3,1,0,0,2,0,nemesiis,
+ipv4,165.227.84.14,medium,IIS2Bleed trace.axd probing,2026-12-11T04:32:16Z,2026-12-11T04:36:41Z,2,0,0,0,0,0,iis2bleed,DigitalOcean
+ipv4,167.99.182.39,medium,IIS2Bleed trace.axd probing,2026-12-11T04:30:21Z,2026-12-11T05:21:15Z,2,0,0,0,0,0,iis2bleed,DigitalOcean
+ipv4,211.167.32.172,high,NemesIIS RCE (HTTP 200 exploit observed),2026-12-09T11:26:57Z,2026-12-09T11:26:58Z,2,1,0,0,1,0,nemesiis,
+ipv4,211.167.49.15,medium,NemesIIS exploit attempt,2026-12-09T11:27:03Z,2026-12-10T00:27:02Z,2,0,0,0,1,0,nemesiis,
+ipv4,34.78.77.104,medium,IIS2Bleed trace.axd probing,2026-12-10T17:23:22Z,2026-12-10T21:28:56Z,2,0,0,0,0,0,iis2bleed,
+ipv4,138.68.86.32,medium,IIS2Bleed trace.axd probing,2026-12-11T04:32:37Z,2026-12-11T04:32:37Z,1,0,0,0,0,0,iis2bleed,DigitalOcean
+ipv4,146.190.103.103,medium,IIS2Bleed trace.axd probing,2026-12-11T04:31:23Z,2026-12-11T04:31:23Z,1,0,0,0,0,0,iis2bleed,
+ipv4,153.56.143.123,medium,NemesIIS exploit attempt,2026-12-10T15:15:11Z,2026-12-10T15:15:11Z,1,0,0,1,0,0,nemesiis,
+ipv4,159.89.127.165,medium,IIS2Bleed trace.axd probing,2026-12-11T04:32:01Z,2026-12-11T04:32:01Z,1,0,0,0,0,0,iis2bleed,DigitalOcean
+ipv4,162.158.158.55,medium,IIS2Bleed trace.axd probing,2026-12-11T04:30:51Z,2026-12-11T04:30:51Z,1,0,0,0,0,0,iis2bleed,
+ipv4,207.175.233.214,medium,IIS2Bleed trace.axd probing,2026-12-10T17:08:47Z,2026-12-10T17:08:47Z,1,0,0,0,0,0,iis2bleed,
+ipv4,211.167.38.218,medium,NemesIIS exploit attempt,2026-12-09T11:27:08Z,2026-12-09T11:27:08Z,1,0,0,0,1,0,nemesiis,
+ipv4,34.156.143.169,medium,IIS2Bleed trace.axd probing,2026-12-10T15:02:34Z,2026-12-10T15:02:34Z,1,0,0,0,0,0,iis2bleed,
+ipv4,34.77.170.221,medium,IIS2Bleed trace.axd probing,2026-12-09T23:56:48Z,2026-12-09T23:56:48Z,1,0,0,0,0,0,iis2bleed,
+ipv4,35.187.23.197,medium,IIS2Bleed trace.axd probing,2026-12-09T16:46:51Z,2026-12-09T16:46:51Z,1,0,0,0,0,0,iis2bleed,
+ipv4,35.74.221.248,medium,NemesIIS exploit attempt,2026-12-10T15:37:35Z,2026-12-10T15:37:35Z,1,0,0,0,1,0,nemesiis,
+ipv4,68.183.180.73,medium,IIS2Bleed trace.axd probing,2026-12-11T01:49:36Z,2026-12-11T01:49:36Z,1,0,0,0,0,0,iis2bleed,DigitalOcean
+sha256,6949B92235070C9D53AFBD7FA8837592207AB4E7942687DE3260F504A8817819,high,NemesIIS post-exploitation web shell 's.aspx' (all copies identical),,,0,,,,,,malware,
+sha256,DBA6791F415DADE18738C9F5211EE8E3397ED601DDFF13B65CD9270FE61200EC,high,NemesIIS post-exploitation web shell 'vnrr0x.aspx' (all copies identical),,,0,,,,,,malware,
+filename,vnrr0x.aspx,medium,NemesIIS encrypted .NET assembly loader filename,,,0,,,,,,malware,
+config-key,7b8eeb584132631e,high,vnrr0x.aspx AES key (Rijndael/ECB/PKCS7),,,0,,,,,,malware,

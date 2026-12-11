@@ -1,0 +1,11 @@
+NemesIIS and IIS2Bleed detection: YARA rules and IOCs
+Copyright 2026 Ben Young
+
+This product includes detection logic derived from
+IIS2Bleed-Nemesiis-detection-kit (https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit),
+licensed under the Apache License, Version 2.0.
+
+Modifications: rules rebuilt as content-only file-at-rest rules for restore-point scanning,
+IIS_ASPX_Webshell_Exec_With_Request_Input extended ($ex8, $in9), and
+NEMESIIS_ASPX_Encrypted_Assembly_Loader added, based on artifacts recovered from a
+compromised server in December 2026.

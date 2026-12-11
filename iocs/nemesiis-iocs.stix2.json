@@ -1,0 +1,1973 @@
+{
+  "type": "bundle",
+  "id": "bundle--9ff7e7b8-01a1-527d-90b2-6634510874ab",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+      "created": "2022-10-01T00:00:00.000Z",
+      "name": "TLP:CLEAR",
+      "extensions": {
+        "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+          "extension_type": "property-extension",
+          "tlp_2_0": "clear"
+        }
+      }
+    },
+    {
+      "type": "identity",
+      "id": "identity--d4b0e7a6-3a8e-4c1d-9b7f-2e5a8c1d0f3e",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "the affected server Incident Response",
+      "identity_class": "organization"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--42ee3d49-b63a-52dd-94dc-5415520a75ad",
+      "spec_version": "2.1",
+      "value": "107.189.10.95"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--959a64f9-08eb-5d17-9eda-dd6fb8cd7a5a",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 107.189.10.95",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '107.189.10.95']",
+      "valid_from": "2026-12-09T23:08:53Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T13:41:36Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--17a99f5f-fcd9-5626-bc45-dc94b421ca86",
+      "spec_version": "2.1",
+      "value": "192.255.143.54"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--dc907616-7087-537f-acd6-677e6442fd0e",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 192.255.143.54",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '192.255.143.54']",
+      "valid_from": "2026-12-09T02:14:05Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T11:24:54Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--200ebbdc-e4c3-5bfd-a9ff-25dd871a7ae9",
+      "spec_version": "2.1",
+      "value": "16.4.23.212"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d457298f-61b8-5e3f-8e33-cd6656c0fcf8",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 16.4.23.212",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '16.4.23.212']",
+      "valid_from": "2026-12-09T07:07:39Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T08:08:09Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--51416625-4ec9-5858-9e74-afb91a63c419",
+      "spec_version": "2.1",
+      "value": "202.79.161.61"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f42a98ed-b8cb-5445-b53f-f5da31e948c1",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 202.79.161.61",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '202.79.161.61']",
+      "valid_from": "2026-12-09T06:08:35Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T20:42:33Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--2b19c10f-42db-5aaa-8f7f-2988705bd79f",
+      "spec_version": "2.1",
+      "value": "77.216.7.152"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--87876f55-45b0-5ee2-b20b-98dbd1a9b72f",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 77.216.7.152",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '77.216.7.152']",
+      "valid_from": "2026-12-10T07:25:56Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T07:53:31Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--ecacb973-7fcb-521b-a5bd-1e11c8b6e584",
+      "spec_version": "2.1",
+      "value": "107.174.228.78"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--792461ac-db28-5400-9637-0bae0804c0e1",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 107.174.228.78",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '107.174.228.78']",
+      "valid_from": "2026-12-09T04:57:11Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T14:37:36Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--278fec51-7895-5107-8546-6c34033ffacf",
+      "spec_version": "2.1",
+      "value": "198.44.7.79"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--a22e0b11-e8d2-562d-8cbd-271d5ec320d7",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 198.44.7.79",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '198.44.7.79']",
+      "valid_from": "2026-12-10T01:15:48Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T01:24:50Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a666070a-7c67-5023-b5e5-a67c6ce2808f",
+      "spec_version": "2.1",
+      "value": "18.167.116.121"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e3c89dc6-fb3b-5954-a0f0-1c33f54f95f6",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 18.167.116.121",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '18.167.116.121']",
+      "valid_from": "2026-12-09T17:57:04Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T11:02:33Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a7fa772b-0db4-50a4-bcd9-b5ed30eb8c0e",
+      "spec_version": "2.1",
+      "value": "198.44.24.232"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--0d98138d-9641-574e-b9ce-a8e21a67e48f",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 198.44.24.232",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '198.44.24.232']",
+      "valid_from": "2026-12-10T08:30:09Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T13:23:49Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--1f28950e-b1cc-5dc6-bf08-abbe6906d532",
+      "spec_version": "2.1",
+      "value": "185.177.72.45"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--b58f2c2e-0cd5-5fe2-bbff-8a0de0786739",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 185.177.72.45",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '185.177.72.45']",
+      "valid_from": "2026-12-10T02:23:05Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T04:17:29Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--652437d3-f271-5b28-8bdd-29ff9c891715",
+      "spec_version": "2.1",
+      "value": "58.152.26.104"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--5c8d367c-a032-5262-b0e5-889991a7e5b9",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 58.152.26.104",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '58.152.26.104']",
+      "valid_from": "2026-12-10T01:03:05Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T14:24:43Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--7370cafd-1cd3-57c9-a8df-0b59dddff6cf",
+      "spec_version": "2.1",
+      "value": "103.171.44.194"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f6dfa9ff-45d6-5a5c-8dc0-9f46ba52c84c",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.171.44.194",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '103.171.44.194']",
+      "valid_from": "2026-12-10T04:56:41Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:57:32Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--2eb59812-99ad-533a-900c-7fa6c1840b6e",
+      "spec_version": "2.1",
+      "value": "74.0.32.38"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--71af73a5-1d46-5ded-9734-e6cebe5d6c7a",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 74.0.32.38",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '74.0.32.38']",
+      "valid_from": "2026-12-10T12:39:08Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T12:39:46Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--5d264617-ee5b-5c58-b32f-cc7ef1f89345",
+      "spec_version": "2.1",
+      "value": "84.247.176.57"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--2ea62e94-57a0-50fe-a665-0a3d3cb7230e",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 84.247.176.57",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '84.247.176.57']",
+      "valid_from": "2026-12-09T11:54:19Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T10:06:05Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--bfae41b0-7917-533a-b22a-08ec7febab2d",
+      "spec_version": "2.1",
+      "value": "107.175.172.60"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--24ae1803-6eb9-54d7-bba8-19ea09205d1d",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 107.175.172.60",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '107.175.172.60']",
+      "valid_from": "2026-12-10T11:23:00Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T11:23:41Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--4ee3f2a0-075a-5daa-b1de-b09e2e951f8e",
+      "spec_version": "2.1",
+      "value": "149.104.111.81"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--62120da7-24b2-5d1c-963e-0021c536260b",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 149.104.111.81",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '149.104.111.81']",
+      "valid_from": "2026-12-09T21:40:36Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T15:46:28Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e2e8666c-9234-501f-beb8-e53a2124dc95",
+      "spec_version": "2.1",
+      "value": "45.196.221.93"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--47ffcec7-eeec-50c9-b539-4aa48fc5116d",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 45.196.221.93",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '45.196.221.93']",
+      "valid_from": "2026-12-10T10:11:18Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:04:31Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a5968a09-d483-5ac6-854c-80d230d10be2",
+      "spec_version": "2.1",
+      "value": "2.24.107.137"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--972c6232-0598-5a99-a732-9a38331bbe05",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 2.24.107.137",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '2.24.107.137']",
+      "valid_from": "2026-12-10T04:53:02Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T04:53:12Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--b16475c5-0089-5f5f-ad65-7fd52d0a9775",
+      "spec_version": "2.1",
+      "value": "65.109.31.102"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d49563c9-712f-5ffe-b82e-780d03fca0ef",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 65.109.31.102",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '65.109.31.102']",
+      "valid_from": "2026-12-09T22:19:40Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T05:00:42Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--8e44d355-1313-5aa2-96ac-558096dd58cd",
+      "spec_version": "2.1",
+      "value": "167.99.130.174"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f5687109-08c7-5b29-8d05-c8181d818492",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 167.99.130.174",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '167.99.130.174']",
+      "valid_from": "2026-12-10T14:54:20Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T15:29:24Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--6c3633b5-dad2-5a0b-9350-d26a99231c0b",
+      "spec_version": "2.1",
+      "value": "159.65.90.60"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--1150e43c-640b-53d1-af51-00c33535eead",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 159.65.90.60",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '159.65.90.60']",
+      "valid_from": "2026-12-09T08:19:26Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T18:50:37Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--514fac31-6dca-58c2-8bc0-812ada82c149",
+      "spec_version": "2.1",
+      "value": "72.60.114.212"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3c2a24ea-6996-53c3-b20f-1a43b9300ea0",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 72.60.114.212",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '72.60.114.212']",
+      "valid_from": "2026-12-10T10:15:47Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T10:15:55Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--53d2e183-0b28-5aff-a980-ce3bacbccd64",
+      "spec_version": "2.1",
+      "value": "216.108.228.39"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--9cf32714-b500-5b90-8e00-666dd29d8dea",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 216.108.228.39",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '216.108.228.39']",
+      "valid_from": "2026-12-09T08:33:13Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T06:40:50Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--8238d5eb-a8c8-5ad1-bcd1-5c4fbb8a7d31",
+      "spec_version": "2.1",
+      "value": "195.201.167.201"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3939e31c-bcb5-5618-878b-e32f9572907b",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 195.201.167.201",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '195.201.167.201']",
+      "valid_from": "2026-12-10T03:26:20Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T03:26:53Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--cc4b3d52-da8e-56c6-9fab-f4c696ea0e20",
+      "spec_version": "2.1",
+      "value": "103.142.130.3"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--45eaaf89-cdeb-5f96-906c-e20da0b87419",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.3",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '103.142.130.3']",
+      "valid_from": "2026-12-09T14:01:31Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T03:11:07Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--c4ba26fc-e0ae-5410-8694-2cc125547df8",
+      "spec_version": "2.1",
+      "value": "61.154.29.149"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--a1db0480-c09e-5995-ad7a-0f9791170585",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 61.154.29.149",
+      "description": "NemesIIS exploit attempt + IIS2Bleed trace.axd",
+      "pattern": "[ipv4-addr:value = '61.154.29.149']",
+      "valid_from": "2026-12-09T11:21:10Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T00:21:14Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--c0267f75-35db-5d0d-8a9b-17333a628fd2",
+      "spec_version": "2.1",
+      "value": "134.209.214.41"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--fd4579a9-ad88-5ef5-9d95-96005cd28f21",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 134.209.214.41",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '134.209.214.41']",
+      "valid_from": "2026-12-09T11:50:31Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T18:50:28Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--3c9a0843-9a98-57de-a421-c1b6e84dd614",
+      "spec_version": "2.1",
+      "value": "151.247.8.139"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--66c37d3d-0481-5295-8c77-abf19a1da0cc",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 151.247.8.139",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '151.247.8.139']",
+      "valid_from": "2026-12-10T02:15:48Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T04:32:30Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--ee863acc-0806-538c-8f12-ab210192162c",
+      "spec_version": "2.1",
+      "value": "206.245.165.128"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--020dc34b-be2a-5c28-a409-5fd691c5864e",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 206.245.165.128",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '206.245.165.128']",
+      "valid_from": "2026-12-09T13:01:38Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T13:02:09Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--561f9dde-b793-5551-a219-9e2247956b70",
+      "spec_version": "2.1",
+      "value": "103.142.130.8"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--c6435fe2-53bf-50bd-9fed-2254a1624560",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.8",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '103.142.130.8']",
+      "valid_from": "2026-12-09T14:01:31Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--30408c6e-2880-5134-9686-511217ff928a",
+      "spec_version": "2.1",
+      "value": "103.142.130.5"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--0839bc22-ca48-540b-8064-3512912109b4",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.5",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '103.142.130.5']",
+      "valid_from": "2026-12-09T14:01:31Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T05:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--62c6cc44-94f9-57f0-9415-cc3f2071035a",
+      "spec_version": "2.1",
+      "value": "103.142.130.7"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--631ba37f-3a17-5104-a03e-93db7929b6e2",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.7",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '103.142.130.7']",
+      "valid_from": "2026-12-09T14:01:30Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--d9f64a71-907a-55a7-bee8-0bafa60664c0",
+      "spec_version": "2.1",
+      "value": "191.101.130.216"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--8edb5bb4-8cb7-58d1-bb63-8f2ae518b82b",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 191.101.130.216",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '191.101.130.216']",
+      "valid_from": "2026-12-10T10:42:24Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T10:42:28Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--cc81a24f-b6c3-5b55-85e5-b6ac49b4be6b",
+      "spec_version": "2.1",
+      "value": "103.142.130.4"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--0b5fcbc3-2e48-53c2-ab21-8941b674f6c8",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.4",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '103.142.130.4']",
+      "valid_from": "2026-12-09T14:01:30Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--f9915ab3-d4e4-568b-9ed2-6035807ab74f",
+      "spec_version": "2.1",
+      "value": "129.227.90.246"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--c398b91d-0274-5a70-a49e-a9e0f3e3c458",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 129.227.90.246",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '129.227.90.246']",
+      "valid_from": "2026-12-09T09:32:15Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T09:33:09Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--eac170c6-d2bc-5d15-ad4c-616c42de3bd4",
+      "spec_version": "2.1",
+      "value": "103.142.130.6"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--b0d3aa7e-1714-57a5-a00c-64c34c2710ab",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.6",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '103.142.130.6']",
+      "valid_from": "2026-12-09T14:01:30Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--3fab1efc-5690-5767-b06e-baa1cbbc258f",
+      "spec_version": "2.1",
+      "value": "137.184.195.44"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--451d5c96-7efc-5cb2-b4bd-01c20a90df3a",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 137.184.195.44",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '137.184.195.44']",
+      "valid_from": "2026-12-09T08:19:26Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T18:50:08Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a6977fda-a51f-5263-9af7-337722cc26bd",
+      "spec_version": "2.1",
+      "value": "178.62.196.82"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--82364530-deb9-5a12-a715-8b69a06f8249",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 178.62.196.82",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '178.62.196.82']",
+      "valid_from": "2026-12-09T08:19:27Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T15:48:54Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--2ab77cfb-32a5-5663-b458-8be8c9245325",
+      "spec_version": "2.1",
+      "value": "20.106.33.178"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--7a710a01-79b8-57c5-8c86-645de302d103",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 20.106.33.178",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '20.106.33.178']",
+      "valid_from": "2026-12-10T06:55:05Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T06:55:26Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--5e9471f1-681b-56a6-aa10-39cfc71ea209",
+      "spec_version": "2.1",
+      "value": "104.248.132.124"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--ca2edc50-ca34-5bdf-8fcd-0301b0adaf02",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 104.248.132.124",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '104.248.132.124']",
+      "valid_from": "2026-12-10T12:36:14Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T12:36:19Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--3cd22d68-4aed-5120-aa48-83f4515d1773",
+      "spec_version": "2.1",
+      "value": "138.197.184.178"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--b3dc1dd0-1afb-511f-aecf-7ddf4bb833c2",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 138.197.184.178",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '138.197.184.178']",
+      "valid_from": "2026-12-10T07:21:42Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T07:21:47Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e4097e0e-c478-5ef6-8f97-f846e665a383",
+      "spec_version": "2.1",
+      "value": "138.68.72.87"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--4f0e2463-f1cb-5348-bb8a-e9875e82135d",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 138.68.72.87",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '138.68.72.87']",
+      "valid_from": "2026-12-10T12:36:52Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T12:36:56Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--b7a3aa68-1e99-5631-a51e-0bc2a470ffec",
+      "spec_version": "2.1",
+      "value": "139.59.128.58"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--6451549e-8f68-5940-97ae-70729a2113dd",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 139.59.128.58",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '139.59.128.58']",
+      "valid_from": "2026-12-10T12:31:15Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T12:31:19Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--fba465dc-741e-5906-a8b5-399b78de325c",
+      "spec_version": "2.1",
+      "value": "164.92.251.125"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--82265ab8-422e-5a9c-ba90-8c4d357bb71c",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 164.92.251.125",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '164.92.251.125']",
+      "valid_from": "2026-12-10T05:19:13Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T05:19:23Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--84768028-d8b2-5986-9a46-d8ee59cad1e1",
+      "spec_version": "2.1",
+      "value": "103.142.130.2"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--2de77c78-71c8-5379-a68b-2a6e3bd26ee6",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 103.142.130.2",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '103.142.130.2']",
+      "valid_from": "2026-12-09T14:01:31Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:51:25Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--18314ef9-09c2-5d2f-a9dc-da16cad82ce4",
+      "spec_version": "2.1",
+      "value": "143.110.248.102"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--74084428-e295-5116-93b1-c97728f0158d",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 143.110.248.102",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '143.110.248.102']",
+      "valid_from": "2026-12-09T11:50:36Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T18:50:18Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--acb96926-5aa6-5f9d-b40b-7be213cc413e",
+      "spec_version": "2.1",
+      "value": "112.22.248.49"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--91ab630c-8908-554f-bd8f-cc46c94cab90",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 112.22.248.49",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '112.22.248.49']",
+      "valid_from": "2026-12-10T14:45:21Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T14:45:38Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--85295a3b-e481-5907-97fc-8cfceed3c343",
+      "spec_version": "2.1",
+      "value": "162.243.114.228"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--8c1d243b-f03c-597c-9084-867a202da911",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 162.243.114.228",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '162.243.114.228']",
+      "valid_from": "2026-12-09T08:19:27Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T08:20:02Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--f549eab0-c253-5947-b1e2-d20d2185ae1e",
+      "spec_version": "2.1",
+      "value": "178.128.46.165"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--8906ac6f-73f0-5d83-92b4-d2db4a2fdfb3",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 178.128.46.165",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '178.128.46.165']",
+      "valid_from": "2026-12-09T14:14:13Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T18:50:24Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--3292a5c0-6e3d-50c4-9e97-7c65d4e9638d",
+      "spec_version": "2.1",
+      "value": "159.223.33.120"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--4e4f2cb7-2621-58bb-8940-577ab836b3cf",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 159.223.33.120",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '159.223.33.120']",
+      "valid_from": "2026-12-09T11:50:50Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T15:48:22Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--f4a97b6c-86df-5a13-a0c9-503cb8d4b8b2",
+      "spec_version": "2.1",
+      "value": "157.254.222.237"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--6106a5dc-604e-504a-94ba-234736cc183f",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 157.254.222.237",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '157.254.222.237']",
+      "valid_from": "2026-12-10T02:01:38Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T02:01:41Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--3c219d0a-0241-5ca9-a001-9ff5f702e8aa",
+      "spec_version": "2.1",
+      "value": "64.227.158.5"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--39ecf3e2-cc3b-55d8-86f2-1ef376d6b13f",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 64.227.158.5",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '64.227.158.5']",
+      "valid_from": "2026-12-09T15:46:45Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T15:48:35Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--25c59489-c902-5a29-92ab-dae298352e9f",
+      "spec_version": "2.1",
+      "value": "69.67.151.204"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d1e39bb1-10b3-523f-961d-dffc08cab965",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 69.67.151.204",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '69.67.151.204']",
+      "valid_from": "2026-12-10T03:45:01Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T03:45:55Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a19b32d4-f30e-51c9-9be7-a4dafdf9ab85",
+      "spec_version": "2.1",
+      "value": "134.209.196.5"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--7580014e-9681-5f71-ba57-f42f55ecaa97",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 134.209.196.5",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '134.209.196.5']",
+      "valid_from": "2026-12-09T08:19:27Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T08:19:52Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--c2a4dfe2-6d8b-5c65-9e01-f938d62ab378",
+      "spec_version": "2.1",
+      "value": "45.56.75.9"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3af36aa9-e943-514b-a909-f255f39e28ee",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 45.56.75.9",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '45.56.75.9']",
+      "valid_from": "2026-12-10T14:42:19Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T14:42:22Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--768e232e-3d91-5c5c-bb53-e772a7e43fb0",
+      "spec_version": "2.1",
+      "value": "61.245.10.210"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--c7a9f65f-7ee3-5de2-9be7-48f2b27b4569",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 61.245.10.210",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '61.245.10.210']",
+      "valid_from": "2026-12-10T11:20:08Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T11:21:16Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e627a8d8-cb5a-5eb3-a715-2ce72d6d24db",
+      "spec_version": "2.1",
+      "value": "163.245.209.122"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--964d1823-dc31-5abb-b19a-94ca243cc4c9",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 163.245.209.122",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '163.245.209.122']",
+      "valid_from": "2026-12-08T21:42:49Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-08T21:42:52Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--9ee29a73-528c-54eb-8629-4d71b74aa4b2",
+      "spec_version": "2.1",
+      "value": "211.167.49.80"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--357142c4-3c00-5566-a933-154565578340",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 211.167.49.80",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '211.167.49.80']",
+      "valid_from": "2026-12-09T12:52:37Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T12:52:43Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--69fac9fe-5b9b-5406-b05d-72001aa1171f",
+      "spec_version": "2.1",
+      "value": "165.227.84.14"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--12174aa7-024b-58e5-8a32-dbe21c3165d4",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 165.227.84.14",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '165.227.84.14']",
+      "valid_from": "2026-12-11T04:32:16Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:36:41Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e388c115-3469-57a4-85e2-ee5229773c72",
+      "spec_version": "2.1",
+      "value": "167.99.182.39"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--5ec1fbc5-b8f6-530e-b39a-00822ead37ec",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 167.99.182.39",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '167.99.182.39']",
+      "valid_from": "2026-12-11T04:30:21Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T05:21:15Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--c38f523c-3e97-5bca-a2af-efd6c8ee408a",
+      "spec_version": "2.1",
+      "value": "211.167.32.172"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--80e4ccc5-55a7-5aa8-9aea-175ee0339db5",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 211.167.32.172",
+      "description": "NemesIIS RCE (HTTP 200 exploit observed)",
+      "pattern": "[ipv4-addr:value = '211.167.32.172']",
+      "valid_from": "2026-12-09T11:26:57Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T11:26:58Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--6aabde64-85dd-5636-a10c-3b3e253db4f3",
+      "spec_version": "2.1",
+      "value": "211.167.49.15"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f2bee37c-6a49-5bf2-a861-48ae7c219863",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 211.167.49.15",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '211.167.49.15']",
+      "valid_from": "2026-12-09T11:27:03Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T00:27:02Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--fdd1d701-ee30-5b12-903c-b002533990c2",
+      "spec_version": "2.1",
+      "value": "34.78.77.104"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--ea458326-361d-5409-b42e-c90df2a4b1da",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 34.78.77.104",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '34.78.77.104']",
+      "valid_from": "2026-12-10T17:23:22Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T21:28:56Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--474641fa-4c3d-5906-91c6-d8ab35343120",
+      "spec_version": "2.1",
+      "value": "138.68.86.32"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--631d0773-9327-5366-8104-1c12aeb7e41c",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 138.68.86.32",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '138.68.86.32']",
+      "valid_from": "2026-12-11T04:32:37Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:32:37Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--20f710fd-9776-554b-a7c4-1ad7abe07d3e",
+      "spec_version": "2.1",
+      "value": "146.190.103.103"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--74111a0c-15ba-59de-958f-958bd64f2259",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 146.190.103.103",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '146.190.103.103']",
+      "valid_from": "2026-12-11T04:31:23Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:31:23Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--897e037a-279d-55fd-b103-0bbbde5f1f0e",
+      "spec_version": "2.1",
+      "value": "153.56.143.123"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d20be25c-2976-52a6-9952-5ab336abc119",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 153.56.143.123",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '153.56.143.123']",
+      "valid_from": "2026-12-10T15:15:11Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T15:15:11Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--cec306eb-cac2-55fd-b969-94a81ad5d9c1",
+      "spec_version": "2.1",
+      "value": "159.89.127.165"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--c91cd671-866c-54b4-90b1-981943151271",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 159.89.127.165",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '159.89.127.165']",
+      "valid_from": "2026-12-11T04:32:01Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:32:01Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--4e59d032-4845-5912-97af-a9daf0ca24dd",
+      "spec_version": "2.1",
+      "value": "162.158.158.55"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3f8fed56-6c3d-59b5-91ec-e35fa3c1f06b",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 162.158.158.55",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '162.158.158.55']",
+      "valid_from": "2026-12-11T04:30:51Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T04:30:51Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--131c9dd7-6a7c-588f-be85-b29fd181c031",
+      "spec_version": "2.1",
+      "value": "207.175.233.214"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--bee63e36-2299-5613-9a2e-929f195393fc",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 207.175.233.214",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '207.175.233.214']",
+      "valid_from": "2026-12-10T17:08:47Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T17:08:47Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--58142440-e948-5605-89c3-a74b69dc3c9f",
+      "spec_version": "2.1",
+      "value": "211.167.38.218"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--327e1ebe-2f6c-5b8f-8267-dd761295f2fc",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 211.167.38.218",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '211.167.38.218']",
+      "valid_from": "2026-12-09T11:27:08Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T11:27:08Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--1d2408c9-c206-5889-8a53-86750e583c8d",
+      "spec_version": "2.1",
+      "value": "34.156.143.169"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--a86f5bac-a42d-5e85-b6a2-a30002d6d328",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 34.156.143.169",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '34.156.143.169']",
+      "valid_from": "2026-12-10T15:02:34Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T15:02:34Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--e6ea5f0e-9be3-5733-9ce7-4b279335d663",
+      "spec_version": "2.1",
+      "value": "34.77.170.221"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e78b430f-3a58-5745-bcf2-43860e1763a2",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 34.77.170.221",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '34.77.170.221']",
+      "valid_from": "2026-12-09T23:56:48Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T23:56:48Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--86cdc30f-975b-563a-8433-36bbc090d57b",
+      "spec_version": "2.1",
+      "value": "35.187.23.197"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3509ffa3-5652-53f8-9fb0-fe9be50b00d0",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 35.187.23.197",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '35.187.23.197']",
+      "valid_from": "2026-12-09T16:46:51Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-09T16:46:51Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--ea3a153c-3476-52e9-8776-c96809fd9214",
+      "spec_version": "2.1",
+      "value": "35.74.221.248"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--79d1181e-52db-5d17-91bc-36212fba18d8",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 35.74.221.248",
+      "description": "NemesIIS exploit attempt",
+      "pattern": "[ipv4-addr:value = '35.74.221.248']",
+      "valid_from": "2026-12-10T15:37:35Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-10T15:37:35Z"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--5f4fb84e-4eb8-585e-b76b-1af8344f327c",
+      "spec_version": "2.1",
+      "value": "68.183.180.73"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--493e147a-b147-5804-aec7-0a0f4f7f0117",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS/IIS2Bleed attacker 68.183.180.73",
+      "description": "IIS2Bleed trace.axd probing",
+      "pattern": "[ipv4-addr:value = '68.183.180.73']",
+      "valid_from": "2026-12-11T01:49:36Z",
+      "confidence": 55,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "valid_until": "2026-12-11T01:49:36Z"
+    },
+    {
+      "type": "file",
+      "id": "file--4136c648-09af-553b-9c08-f3265902d010",
+      "spec_version": "2.1",
+      "name": "s.aspx",
+      "hashes": {
+        "SHA-256": "6949B92235070C9D53AFBD7FA8837592207AB4E7942687DE3260F504A8817819"
+      }
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d41ef82c-1da5-593e-9114-37ac1c9d85cb",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS post-exploitation web shell 's.aspx' (all copies identical)",
+      "pattern": "[file:hashes.'SHA-256' = '6949B92235070C9D53AFBD7FA8837592207AB4E7942687DE3260F504A8817819']",
+      "valid_from": "2026-12-11T06:22:35Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "file",
+      "id": "file--d7fee448-bc7a-5c95-b076-0e14971efc11",
+      "spec_version": "2.1",
+      "name": "vnrr0x.aspx",
+      "hashes": {
+        "SHA-256": "DBA6791F415DADE18738C9F5211EE8E3397ED601DDFF13B65CD9270FE61200EC"
+      }
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--6770961b-67c2-5f46-9c1c-ae98508d99b8",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "NemesIIS post-exploitation web shell 'vnrr0x.aspx' (all copies identical)",
+      "pattern": "[file:hashes.'SHA-256' = 'DBA6791F415DADE18738C9F5211EE8E3397ED601DDFF13B65CD9270FE61200EC']",
+      "valid_from": "2026-12-11T06:22:35Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f56aaf5a-989e-5e0a-91cd-c2841094b7c5",
+      "created": "2026-12-11T06:22:35Z",
+      "modified": "2026-12-11T06:22:35Z",
+      "spec_version": "2.1",
+      "name": "vnrr0x.aspx AES key (Rijndael/ECB/PKCS7)",
+      "pattern": "[artifact:payload_bin = 'key:7b8eeb584132631e']",
+      "valid_from": "2026-12-11T06:22:35Z",
+      "confidence": 85,
+      "labels": [
+        "malicious-activity"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    }
+  ]
+}
