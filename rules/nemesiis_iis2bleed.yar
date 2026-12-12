@@ -21,7 +21,11 @@
       * IIS_ASPX_Webshell_Exec_With_Request_Input: added $ex8 ("cmd /c") and $in9
         (Request("...")), which the real s.aspx used and the original rule missed.
       * Added NEMESIIS_ASPX_Encrypted_Assembly_Loader for the vnrr0x.aspx loader.
-    Still unvalidated: NEMESIIS_ASPNET_Compiled_WinSxS_Target (no artifact to test).
+    Update (13 December 2026): a Veeam backup scan of the server's restore points fired the
+    IIS log, EVTX, web shell and loader rules on real artifacts, and validated
+    NEMESIIS_ASPNET_Compiled_WinSxS_Target (33 App_Web_default.aspx.*.dll files). Added NEMESIIS_IISLog_TraceId_Payload_Variant
+    for the X-Trace-Id payload seen after patching.
+    Follow-up: https://benyoung.blog/blog/nemesiis-after-the-patch/
     Write-up: https://benyoung.blog/blog/nemesiis-legacy-iis-server-compromise/
 */
 
@@ -82,6 +86,22 @@ rule NEMESIIS_IISLog_Traversal_Gadgets
         $3dot_bslash = /\x20GET\x20\/[^\x20\r\n]{0,2048}\/\.\.\.+\/[^\x20\r\n]{0,2048}(\.\.\?\\|\\\.\.\\|\.\.\?%5c|%5c\.\.%5c)/ nocase
     condition:
         IIS_W3C_Log and any of them
+}
+
+rule NEMESIIS_IISLog_TraceId_Payload_Variant
+{
+    meta:
+        description = "IIS log contains the post-patch NemesIIS payload variant: AddHeader('X-Trace-Id', Math.Pow(999,2)+nonce) instead of the original X-Marker header"
+        cve = "CVE-2026-142748"
+        confidence = "high"
+        artifact = "IIS W3C access logs"
+        note = "First seen 10 Dec 2026 in three sweeps that all missed (404). The dominant payload on 12 Dec 2026, after patching, from 10 source IPs, all blocked. Distinct marker (Math.Pow(999,2) = 998001) and RCE-verification header (X-Trace-Id) vs the original X-Marker campaign. The number in Math.Pow may rotate."
+    strings:
+        $pow = /Math\.Pow\([0-9]{1,6},[ ]?2\)/ nocase
+        $tid = "X-Trace-Id" ascii nocase
+        $add = "AddHeader" ascii nocase
+    condition:
+        IIS_W3C_Log and $pow and ($tid or $add)
 }
 
 /* ----------------------------------------------------------------------------------- */

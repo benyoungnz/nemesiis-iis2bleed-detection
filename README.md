@@ -9,6 +9,9 @@ server, exploited between 9 and 11 December 2026. The full write-up, including h
 evidence was collected and how the rules changed, is here:
 <https://benyoung.blog/blog/nemesiis-legacy-iis-server-compromise/>
 
+The follow-up, covering how the attack changed after patching, is here:
+<https://benyoung.blog/blog/nemesiis-after-the-patch/>
+
 This repository contains detection content only. It does not contain exploit code,
 exploit requests or working web shells.
 
@@ -16,9 +19,11 @@ exploit requests or working web shells.
 
 | Path | What it is |
 |---|---|
-| `rules/nemesiis_iis2bleed.yar` | 11 YARA rules for artifacts at rest: IIS logs, ASP.NET generated source and build output, Application event logs, web shells and posture checks |
+| `rules/nemesiis_iis2bleed.yar` | 12 YARA rules for artifacts at rest: IIS logs, ASP.NET generated source and build output, Application event logs, web shells and posture checks |
 | `iocs/nemesiis-iocs.csv` | File hashes, file name, AES key and 75 attacker IPs, with first and last seen (UTC), hit counts, HTTP status breakdown and provider |
 | `iocs/nemesiis-iocs.stix2.json` | The same indicators as a STIX 2.1 bundle, TLP:CLEAR |
+| `iocs/nemesiis-iocs-postpatch.csv` | 55 source IPs from 12 December 2026 (UTC), after patching, with timings, counts, HTTP status breakdown, payload type and whether each was active before the patch |
+| `iocs/nemesiis-iocs-postpatch.stix2.json` | The post-patch IPs as a STIX 2.1 bundle, TLP:CLEAR |
 
 ## The rules
 
@@ -31,9 +36,10 @@ Each rule anchors on file-type context and states its confidence in `meta.confid
 | `NEMESIIS_IISLog_WinSxS_WebAdmin_Target` | high | IIS log, request for WinSxS `aspnet_webadmin` |
 | `NEMESIIS_IISLog_Unicode_Quote_Breakout` | high | IIS log, curly quotes or U+2028 in the path |
 | `NEMESIIS_IISLog_Traversal_Gadgets` | medium | IIS log, cookieless token with three-dot or backslash traversal |
+| `NEMESIIS_IISLog_TraceId_Payload_Variant` | high | IIS log, `X-Trace-Id` / `Math.Pow` payload variant |
 | `IIS2BLEED_IISLog_ShortName_Config_Request` | medium | IIS log, 8.3 short-name request for a `.config` file |
 | `NEMESIIS_ASPNET_Generated_Source_Injection` | high | ASP.NET generated `.vb` source |
-| `NEMESIIS_ASPNET_Compiled_WinSxS_Target` | high (unvalidated) | `.compiled` / `App_Web_*.dll` |
+| `NEMESIIS_ASPNET_Compiled_WinSxS_Target` | high | `.compiled` / `App_Web_*.dll` |
 | `IIS_ASPX_Webshell_Exec_With_Request_Input` | medium | Generic ASP.NET web shell heuristic |
 | `NEMESIIS_ASPX_Encrypted_Assembly_Loader` | high | AES-decrypting in-memory assembly loader |
 | `NEMESIIS_EVTX_Leading_DotDot_Error` | medium | `Application.evtx`, NemesIIS exception |
@@ -47,8 +53,11 @@ they appear in.
 ### Validation status
 
 Validated against real artifacts from the compromised server: the IIS log rules, the
-EVTX rule, the web shell rule and the loader rule. `NEMESIIS_ASPNET_Compiled_WinSxS_Target`
-has not been validated, because no such artifact existed on that server.
+EVTX rule, the web shell rule and the loader rule. A Veeam backup scan of the server's
+restore points then validated `NEMESIIS_ASPNET_Compiled_WinSxS_Target` against 33 compiled
+`App_Web_default.aspx.*.dll` assemblies. `NEMESIIS_IISLog_TraceId_Payload_Variant` fires on
+the 177 real `X-Trace-Id` requests in this server's logs from 10 and 11 December, and on
+none of the other 9,137 exploit-signature lines.
 
 ## The IOCs
 
@@ -63,6 +72,10 @@ The IP addresses were observed between 9 and 11 December 2026. Most are cloud se
 that rotate and get reassigned, so use them to search your own logs for that window,
 not as a standing block list. Patching is the fix. Cloudflare edge addresses have been
 removed.
+
+The post-patch IPs were observed on 12 December 2026 (UTC). None got through. The
+`X-Trace-Id` payload also carries a fixed string, `8620796c23fe3517f5235d17db347aff`,
+after its `998001` marker, which is more durable to hunt on than the addresses.
 
 ## Credit and licence
 
