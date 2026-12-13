@@ -12,8 +12,8 @@ evidence was collected and how the rules changed, is here:
 The follow-up, covering how the attack changed after patching, is here:
 <https://benyoung.blog/blog/nemesiis-after-the-patch/>
 
-This repository contains detection content only. It does not contain exploit code,
-exploit requests or working web shells.
+This repository contains detection and hunting content only. It does not contain exploit
+code, exploit requests or working web shells.
 
 ## Contents
 
@@ -24,6 +24,8 @@ exploit requests or working web shells.
 | `iocs/nemesiis-iocs.stix2.json` | The same indicators as a STIX 2.1 bundle, TLP:CLEAR |
 | `iocs/nemesiis-iocs-postpatch.csv` | 109 source IPs from 12 and 13 December 2026 (UTC), after patching, with timings, daily counts, HTTP status breakdown, payload type and whether each was active before the patch |
 | `iocs/nemesiis-iocs-postpatch.stix2.json` | The post-patch IPs as a STIX 2.1 bundle, TLP:CLEAR |
+| `tools/Find-NemesIIS.ps1` | Read-only PowerShell script that hunts IIS logs for NemesIIS exploit requests and groups them by payload |
+| `data/nemesiis-requests-hourly.csv` | Hourly summary of every exploit request this server logged, 9 to 13 December 2026, by payload and HTTP status, with no request text |
 
 ## The rules
 
@@ -81,6 +83,48 @@ The post-patch IPs were observed on 12 and 13 December 2026 (UTC). None got thro
 The `payload_type` column says which payload each address sent; every address sent only one. The
 `X-Trace-Id` payload also carries a fixed string, `8620796c23fe3517f5235d17db347aff`,
 after its `998001` marker, which is more durable to hunt on than the addresses.
+
+## Hunting your own logs
+
+`tools/Find-NemesIIS.ps1` searches IIS W3C logs for requests that reference the WinSxS
+`aspnet_webadmin` component, which every NemesIIS exploit request names whatever its payload,
+and classifies each one by what its injected code does: `check` (sets a marker such as
+`X-Trace-Id`, `X-Marker` or `X-VulTriggered`), `command` (runs a command) or `loader`
+(downloads and loads an assembly). Matching ignores case. It's read-only, needs no modules,
+and runs on Windows PowerShell 5.1 or PowerShell 7.
+
+```powershell
+.\tools\Find-NemesIIS.ps1 -LogPath C:\inetpub\logs\LogFiles -Since 2026-12-01 -OutCsv .\nemesiis-hunt.csv
+```
+
+It writes one row per request and prints a summary by date, status, payload and source.
+Any `200` is flagged first: on these requests it means the injected code ran. A `500` means
+the request reached ASP.NET, so the server was likely unpatched at the time. On a patched
+server, expect `400` (rejected by IIS before ASP.NET) and `404` (a component build the server
+doesn't have). Add `-IncludeSample` to keep the first 200 characters of each request path,
+which is the attacker's payload, for triage.
+
+Run against this server's own logs for 9 to 11 December 2026, it finds all 9,304 exploit
+requests, flags the 119 that returned 200 and the 341 that returned 500, and classifies 2,171
+as command payloads, matching `NEMESIIS_IISLog_Exec_Or_Loader_Payload`.
+
+## The data
+
+`data/nemesiis-requests-hourly.csv` summarises the 25,644 exploit requests this server logged
+from 9 to 13 December 2026, so the numbers in the write-ups can be checked and the charts
+redrawn. Each row is one hour, payload and HTTP status:
+
+| Column | Meaning |
+|---|---|
+| `date_utc`, `hour_utc` | When IIS logged the requests, in UTC |
+| `patch` | `before` (9 to 11 December) or `after` (12 and 13 December) |
+| `payload_group`, `payload` | The same classification as `Find-NemesIIS.ps1` |
+| `http_status` | The status IIS returned |
+| `requests` | Number of requests |
+| `distinct_sources` | Number of source IPs behind them |
+
+The data stops at 20:06 UTC on 13 December. It contains no request text, component build
+numbers or IP addresses; the source IPs are in the IOC files.
 
 ## Credit and licence
 

@@ -1,0 +1,303 @@
+date_utc,hour_utc,patch,payload_group,payload,http_status,requests,distinct_sources
+2026-12-09,10,before,check,NEMESIIS-RCE,404,3,1
+2026-12-09,15,before,check,X-VulTriggered,404,84,1
+2026-12-09,17,before,check,X-VulTriggered,404,124,2
+2026-12-09,19,before,check,X-Marker,200,7,1
+2026-12-09,19,before,check,X-Marker,301,2,1
+2026-12-09,19,before,check,X-Marker,400,18,1
+2026-12-09,19,before,check,X-Marker,500,17,1
+2026-12-09,20,before,command,run command,301,415,1
+2026-12-09,21,before,check,X-VulTriggered,404,114,1
+2026-12-09,21,before,command,run command,301,1049,1
+2026-12-09,21,before,command,run command,404,51,5
+2026-12-09,21,before,command,run command,500,8,1
+2026-12-09,22,before,check,Nx-zD,404,21,1
+2026-12-10,00,before,check,NEMESIIS-RCE,301,3,1
+2026-12-10,00,before,check,NEMESIIS-RCE,400,3,1
+2026-12-10,00,before,check,Nx-zD,404,21,1
+2026-12-10,00,before,check,X-VulTriggered,404,114,1
+2026-12-10,00,before,check,body token,200,1,1
+2026-12-10,00,before,check,body token,500,2,2
+2026-12-10,00,before,command,run command,400,12,6
+2026-12-10,00,before,command,run command,500,1,1
+2026-12-10,01,before,check,NEMESIIS-RCE,301,6,1
+2026-12-10,01,before,check,NEMESIIS-RCE,400,6,1
+2026-12-10,01,before,check,X-VulTriggered,404,342,2
+2026-12-10,01,before,check,body token,200,1,1
+2026-12-10,01,before,check,body token,500,2,1
+2026-12-10,01,before,check,other,200,4,1
+2026-12-10,01,before,command,run command,200,4,1
+2026-12-10,01,before,command,run command,500,1,1
+2026-12-10,02,before,check,X-Marker,404,24,1
+2026-12-10,03,before,check,X-Marker,200,2,1
+2026-12-10,03,before,check,X-Marker,400,21,7
+2026-12-10,03,before,check,X-Marker,500,40,7
+2026-12-10,03,before,check,X-VulTriggered,404,2,1
+2026-12-10,03,before,command,run command,404,16,3
+2026-12-10,04,before,check,X-Marker,200,2,2
+2026-12-10,04,before,check,X-Marker,301,42,7
+2026-12-10,04,before,check,X-Marker,404,19,7
+2026-12-10,04,before,check,X-VulTriggered,404,2,1
+2026-12-10,04,before,command,run command,404,64,8
+2026-12-10,05,before,check,X-Marker,404,19,7
+2026-12-10,05,before,check,X-Marker,500,2,2
+2026-12-10,06,before,check,NEMESIIS-RCE,400,6,1
+2026-12-10,06,before,check,NEMESIIS-RCE,500,12,1
+2026-12-10,06,before,command,run command,301,8,1
+2026-12-10,07,before,check,NEMESIIS-RCE,500,2,1
+2026-12-10,07,before,check,X-Marker,200,1,1
+2026-12-10,07,before,check,X-Marker,301,4,1
+2026-12-10,07,before,check,X-Marker,404,1116,1
+2026-12-10,07,before,command,run command,404,13,5
+2026-12-10,08,before,check,NEMESIIS-RCE,500,7,1
+2026-12-10,08,before,check,X-VulTriggered,404,228,1
+2026-12-10,09,before,check,NEMESIIS-RCE,500,20,1
+2026-12-10,09,before,check,X-VulTriggered,404,342,1
+2026-12-10,09,before,check,other,200,1,1
+2026-12-10,09,before,command,run command,200,1,1
+2026-12-10,10,before,check,NEMESIIS-RCE,500,15,1
+2026-12-10,10,before,check,body token,200,2,1
+2026-12-10,10,before,check,body token,500,4,1
+2026-12-10,10,before,command,run command,500,2,1
+2026-12-10,11,before,check,NEMESIIS-RCE,200,2,2
+2026-12-10,11,before,check,NEMESIIS-RCE,500,28,2
+2026-12-10,11,before,check,X-VulTriggered,404,342,1
+2026-12-10,12,before,check,NEMESIIS-RCE,200,4,1
+2026-12-10,12,before,check,NEMESIIS-RCE,301,6,1
+2026-12-10,12,before,check,NEMESIIS-RCE,400,8,1
+2026-12-10,12,before,check,NEMESIIS-RCE,404,1380,1
+2026-12-10,12,before,check,X-VulTriggered,400,1,1
+2026-12-10,12,before,check,X-VulTriggered,404,114,1
+2026-12-10,13,before,check,NEMESIIS-RCE,200,2,1
+2026-12-10,13,before,check,NEMESIIS-RCE,500,12,1
+2026-12-10,13,before,check,X-VulTriggered,404,114,1
+2026-12-10,13,before,check,other,200,6,1
+2026-12-10,13,before,command,run command,500,6,1
+2026-12-10,14,before,check,Nx-zD,404,21,1
+2026-12-10,14,before,check,X-Marker,200,2,1
+2026-12-10,14,before,check,X-Marker,500,40,1
+2026-12-10,14,before,check,X-VulTriggered,200,34,1
+2026-12-10,14,before,check,X-VulTriggered,404,146,1
+2026-12-10,14,before,check,body token,200,6,1
+2026-12-10,14,before,command,run command,500,2,1
+2026-12-10,15,before,check,NEMESIIS-RCE,301,10,1
+2026-12-10,15,before,check,NEMESIIS-RCE,400,2,1
+2026-12-10,15,before,check,NEMESIIS-RCE,404,52,2
+2026-12-10,15,before,check,body token,200,2,1
+2026-12-10,15,before,check,body token,500,4,1
+2026-12-10,15,before,command,run command,500,10,1
+2026-12-10,16,before,check,NEMESIIS-RCE,404,35,2
+2026-12-10,17,before,check,NEMESIIS-RCE,200,2,1
+2026-12-10,17,before,check,NEMESIIS-RCE,301,10,1
+2026-12-10,17,before,check,NEMESIIS-RCE,400,2,1
+2026-12-10,17,before,check,NEMESIIS-RCE,404,1007,2
+2026-12-10,17,before,check,NEMESIIS-RCE,500,8,1
+2026-12-10,17,before,check,X-Marker,400,44,1
+2026-12-10,17,before,check,body token,404,46,1
+2026-12-10,18,before,check,NEMESIIS-RCE,301,29,1
+2026-12-10,18,before,check,NEMESIIS-RCE,400,8,1
+2026-12-10,18,before,check,NEMESIIS-RCE,404,21,1
+2026-12-10,18,before,check,X-Marker,400,42,1
+2026-12-10,18,before,check,X-VulTriggered,301,114,1
+2026-12-10,18,before,command,run command,400,1,1
+2026-12-10,18,before,command,run command,404,18,1
+2026-12-10,19,before,check,X-Marker,200,1,1
+2026-12-10,19,before,check,X-Marker,500,14,1
+2026-12-10,19,before,check,body token,200,2,1
+2026-12-10,19,before,check,other,200,3,1
+2026-12-10,19,before,command,run command,200,1,1
+2026-12-10,19,before,command,run command,404,12,1
+2026-12-10,20,before,command,run command,404,314,2
+2026-12-10,21,before,check,X-Trace-Id,404,59,1
+2026-12-10,21,before,check,X-VulTriggered,404,114,1
+2026-12-10,23,before,check,Nx-zD,404,21,1
+2026-12-10,23,before,check,X-Marker,200,3,1
+2026-12-10,23,before,check,X-Marker,400,12,1
+2026-12-10,23,before,check,X-Marker,404,2,1
+2026-12-10,23,before,check,X-Marker,500,8,1
+2026-12-10,23,before,check,body token,404,22,1
+2026-12-10,23,before,check,other,200,2,1
+2026-12-10,23,before,check,other,404,35,1
+2026-12-10,23,before,check,other,500,1,1
+2026-12-11,00,before,check,NEMESIIS-RCE,500,4,1
+2026-12-11,00,before,check,X-Trace-Id,404,59,1
+2026-12-11,00,before,check,X-VulTriggered,404,114,1
+2026-12-11,00,before,command,run command,200,6,1
+2026-12-11,01,before,command,run command,200,1,1
+2026-12-11,01,before,command,run command,301,63,1
+2026-12-11,01,before,command,run command,404,54,3
+2026-12-11,02,before,check,X-Trace-Id,404,59,1
+2026-12-11,03,before,check,NEMESIIS-RCE,404,12,1
+2026-12-11,03,before,check,X-Marker,200,1,1
+2026-12-11,03,before,check,X-Marker,500,4,1
+2026-12-11,03,before,check,X-VulTriggered,404,1,1
+2026-12-11,03,before,check,other,200,7,1
+2026-12-11,03,before,check,other,500,1,1
+2026-12-11,03,before,command,run command,500,18,1
+2026-12-11,04,before,check,X-Marker,400,2,2
+2026-12-11,04,before,check,X-Marker,500,22,1
+2026-12-11,04,before,check,X-Trace-Id,400,1,1
+2026-12-11,04,before,check,other,200,5,1
+2026-12-11,04,before,check,other,500,1,1
+2026-12-11,04,before,command,run command,200,1,1
+2026-12-11,04,before,command,run command,500,19,2
+2026-12-11,05,before,check,X-Marker,400,1,1
+2026-12-11,05,before,check,X-Marker,500,4,1
+2026-12-12,00,after,check,X-Trace-Id,404,59,1
+2026-12-12,00,after,check,X-VulTriggered,404,114,1
+2026-12-12,01,after,check,X-VulTriggered,404,28,1
+2026-12-12,02,after,check,X-Marker,404,44,1
+2026-12-12,02,after,check,X-VulTriggered,404,114,1
+2026-12-12,02,after,command,run command,301,8,1
+2026-12-12,02,after,command,run command,404,8,1
+2026-12-12,03,after,check,X-Trace-Id,400,1,1
+2026-12-12,04,after,check,X-Marker,400,22,1
+2026-12-12,05,after,check,NEMESIIS-RCE,404,36,1
+2026-12-12,05,after,check,X-Marker,404,56,2
+2026-12-12,06,after,check,X-Marker,400,80,1
+2026-12-12,06,after,check,X-VulTriggered,404,102,1
+2026-12-12,07,after,check,Lkx-Math,404,26,1
+2026-12-12,08,after,check,X-Marker,400,8,1
+2026-12-12,08,after,check,X-Marker,404,42,1
+2026-12-12,08,after,check,X-Marker,503,2,1
+2026-12-12,08,after,check,X-Trace-Id,404,295,1
+2026-12-12,08,after,check,X-VulTriggered,404,72,1
+2026-12-12,08,after,check,body token,301,33,1
+2026-12-12,09,after,check,NEMESIIS-RCE,404,36,1
+2026-12-12,09,after,check,X-Marker,400,8,1
+2026-12-12,09,after,check,X-Marker,404,44,1
+2026-12-12,09,after,check,X-Trace-Id,400,59,1
+2026-12-12,09,after,check,X-Trace-Id,404,295,1
+2026-12-12,09,after,check,X-VulTriggered,404,114,1
+2026-12-12,10,after,check,NEMESIIS-RCE,404,35,1
+2026-12-12,10,after,check,X-Marker,301,44,1
+2026-12-12,10,after,check,X-Marker,400,28,1
+2026-12-12,10,after,check,X-Trace-Id,404,59,1
+2026-12-12,11,after,check,X-Marker,404,44,1
+2026-12-12,11,after,check,X-Trace-Id,400,118,1
+2026-12-12,11,after,check,X-Trace-Id,404,59,1
+2026-12-12,11,after,check,X-VulTriggered,404,17,1
+2026-12-12,12,after,check,X-Marker,400,97,2
+2026-12-12,12,after,check,X-Trace-Id,404,177,3
+2026-12-12,12,after,check,X-VulTriggered,404,208,1
+2026-12-12,12,after,command,run command,404,7,1
+2026-12-12,13,after,check,NEMESIIS-RCE,404,539,1
+2026-12-12,13,after,check,X-Marker,404,56,2
+2026-12-12,13,after,check,X-Trace-Id,400,59,1
+2026-12-12,13,after,check,X-Trace-Id,404,59,1
+2026-12-12,13,after,command,run command,301,24,1
+2026-12-12,13,after,command,run command,404,8,1
+2026-12-12,14,after,check,NEMESIIS-RCE,404,92,1
+2026-12-12,14,after,check,X-Trace-Id,404,177,2
+2026-12-12,14,after,check,X-VulTriggered,404,114,1
+2026-12-12,14,after,check,body token,400,4,1
+2026-12-12,15,after,check,X-Trace-Id,404,59,1
+2026-12-12,15,after,command,run command,404,7,1
+2026-12-12,16,after,check,NEMESIIS-RCE,404,107,3
+2026-12-12,16,after,check,X-Trace-Id,400,59,1
+2026-12-12,16,after,check,X-Trace-Id,404,649,3
+2026-12-12,16,after,check,body token,400,3,1
+2026-12-12,16,after,command,run command,400,2,1
+2026-12-12,17,after,check,X-Marker,400,22,1
+2026-12-12,17,after,check,X-Trace-Id,404,282,4
+2026-12-12,17,after,check,X-VulTriggered,404,121,1
+2026-12-12,18,after,check,NEMESIIS-RCE,404,35,1
+2026-12-12,18,after,check,X-Trace-Id,400,177,2
+2026-12-12,18,after,check,X-Trace-Id,404,249,2
+2026-12-12,18,after,check,X-VulTriggered,400,2,1
+2026-12-12,18,after,check,body token,400,4,1
+2026-12-12,18,after,command,run command,400,2,1
+2026-12-12,19,after,check,NEMESIIS-RCE,404,10,10
+2026-12-12,19,after,check,X-Trace-Id,404,413,2
+2026-12-12,19,after,check,X-VulTriggered,404,2,1
+2026-12-12,19,after,check,body token,400,1,1
+2026-12-12,20,after,check,NEMESIIS-RCE,404,12,1
+2026-12-12,20,after,check,X-Marker,404,28,1
+2026-12-12,20,after,check,X-Trace-Id,404,118,1
+2026-12-12,20,after,command,run command,301,8,1
+2026-12-12,20,after,command,run command,404,8,1
+2026-12-12,21,after,check,NEMESIIS-RCE,404,36,1
+2026-12-12,21,after,check,X-Marker,400,22,1
+2026-12-12,21,after,check,X-Trace-Id,404,177,2
+2026-12-12,21,after,check,X-VulTriggered,404,1,1
+2026-12-12,22,after,check,X-Marker,400,1,1
+2026-12-12,22,after,check,X-Trace-Id,400,59,1
+2026-12-12,22,after,check,X-Trace-Id,404,177,2
+2026-12-12,23,after,check,NEMESIIS-RCE,400,51,1
+2026-12-12,23,after,check,NEMESIIS-RCE,404,17,1
+2026-12-12,23,after,check,X-Marker,400,22,1
+2026-12-12,23,after,check,X-Marker,404,22,1
+2026-12-12,23,after,check,X-Trace-Id,404,649,4
+2026-12-13,00,after,check,NEMESIIS-RCE,400,51,1
+2026-12-13,00,after,check,X-Marker,404,28,1
+2026-12-13,00,after,check,X-Trace-Id,404,433,2
+2026-12-13,00,after,check,X-VulTriggered,404,85,1
+2026-12-13,00,after,command,run command,400,2,1
+2026-12-13,00,after,loader,download and load assembly,404,57,1
+2026-12-13,01,after,check,NEMESIIS-RCE,404,104,1
+2026-12-13,01,after,check,X-Trace-Id,404,393,3
+2026-12-13,01,after,check,X-VulTriggered,404,87,1
+2026-12-13,02,after,check,X-Trace-Id,404,767,2
+2026-12-13,03,after,check,X-Trace-Id,404,1339,2
+2026-12-13,03,after,check,X-VulTriggered,400,1,1
+2026-12-13,03,after,loader,download and load assembly,404,57,1
+2026-12-13,04,after,check,NEMESIIS-RCE,404,40,1
+2026-12-13,04,after,check,X-Trace-Id,404,236,2
+2026-12-13,05,after,check,NEMESIIS-RCE,400,12,1
+2026-12-13,05,after,check,NEMESIIS-RCE,404,105,2
+2026-12-13,05,after,check,Nx-zD,400,2,1
+2026-12-13,05,after,check,X-Trace-Id,404,649,2
+2026-12-13,05,after,check,body token,400,3,1
+2026-12-13,06,after,check,X-Marker,301,32,1
+2026-12-13,06,after,check,X-Trace-Id,404,177,1
+2026-12-13,06,after,check,X-VulTriggered,404,114,1
+2026-12-13,06,after,check,body token,400,3,1
+2026-12-13,06,after,command,run command,404,51,1
+2026-12-13,07,after,check,X-Marker,400,76,1
+2026-12-13,07,after,check,X-VulTriggered,400,1,1
+2026-12-13,07,after,check,body token,400,6,1
+2026-12-13,08,after,check,NEMESIIS-RCE,404,54,1
+2026-12-13,08,after,check,X-Marker,400,37,1
+2026-12-13,08,after,check,X-Marker,404,40,2
+2026-12-13,09,after,check,NEMESIIS-RCE,301,54,1
+2026-12-13,09,after,check,NEMESIIS-RCE,400,108,2
+2026-12-13,09,after,check,NEMESIIS-RCE,404,162,3
+2026-12-13,09,after,check,X-Marker,400,31,1
+2026-12-13,09,after,check,X-Marker,404,28,1
+2026-12-13,10,after,check,NEMESIIS-RCE,400,54,1
+2026-12-13,10,after,check,NEMESIIS-RCE,404,16,1
+2026-12-13,10,after,check,X-VulTriggered,404,228,1
+2026-12-13,10,after,command,run command,404,30,1
+2026-12-13,11,after,check,NEMESIIS-RCE,404,36,2
+2026-12-13,12,after,check,NEMESIIS-RCE,400,12,1
+2026-12-13,12,after,check,NEMESIIS-RCE,404,87,2
+2026-12-13,12,after,check,X-Trace-Id,301,59,1
+2026-12-13,13,after,check,Lkx-Math,404,29,1
+2026-12-13,13,after,check,NEMESIIS-RCE,404,76,2
+2026-12-13,13,after,check,X-Trace-Id,404,59,1
+2026-12-13,14,after,check,NEMESIIS-RCE,400,51,7
+2026-12-13,14,after,check,Nx-zD,400,2,1
+2026-12-13,14,after,check,Nx-zD,404,42,1
+2026-12-13,14,after,check,X-Trace-Id,404,177,1
+2026-12-13,14,after,check,X-VulTriggered,404,301,1
+2026-12-13,15,after,check,X-Trace-Id,400,118,2
+2026-12-13,15,after,check,X-Trace-Id,404,708,2
+2026-12-13,16,after,check,X-Trace-Id,404,59,1
+2026-12-13,16,after,check,body token,400,3,1
+2026-12-13,17,after,check,X-Trace-Id,404,1073,3
+2026-12-13,17,after,check,body token,301,48,1
+2026-12-13,17,after,check,body token,400,9,2
+2026-12-13,17,after,command,run command,400,7,1
+2026-12-13,17,after,command,run command,404,33,2
+2026-12-13,18,after,check,NEMESIIS-RCE,404,39,2
+2026-12-13,18,after,check,X-Trace-Id,404,48,1
+2026-12-13,18,after,check,X-VulTriggered,400,2,1
+2026-12-13,18,after,check,X-VulTriggered,404,8,1
+2026-12-13,18,after,command,run command,400,28,1
+2026-12-13,19,after,check,NEMESIIS-RCE,404,3,1
+2026-12-13,19,after,check,X-Trace-Id,400,30,1
+2026-12-13,19,after,check,X-Trace-Id,404,59,1
+2026-12-13,19,after,command,run command,404,3,1
+2026-12-13,19,after,loader,download and load assembly,400,2,1
+2026-12-13,20,after,check,X-Trace-Id,400,29,1
+2026-12-13,20,after,check,body token,400,2,1
