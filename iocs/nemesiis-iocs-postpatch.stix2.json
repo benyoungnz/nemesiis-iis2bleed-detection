@@ -18,16 +18,56 @@
   },
   {
    "type": "indicator",
+   "id": "indicator--cc37c9c3-39bc-56ca-81ff-4c10a774305e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 72.11.151.24",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '72.11.151.24']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T10:02:35Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
    "id": "indicator--6531707b-5250-5072-b251-4f65b53ef4bc",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 167.160.191.33",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '167.160.191.33']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T08:24:23Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c41d76a9-b35b-5812-af91-cb0dae5d5077",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 96.44.170.34",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '96.44.170.34']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T23:35:27Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -40,54 +80,14 @@
    "type": "indicator",
    "id": "indicator--ed88c64b-2a31-5418-b7e7-cc7f7591f652",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 172.245.126.120",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '172.245.126.120']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T12:44:09Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--68a1a9a3-dce0-5d81-a0f4-91ef5cc5345c",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 188.166.64.124",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '188.166.64.124']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T13:11:03Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--b327af08-54db-53fc-8287-ceb16aec6872",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 192.255.143.54",
-   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
-   "pattern": "[ipv4-addr:value = '192.255.143.54']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T00:02:54Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -100,14 +100,34 @@
    "type": "indicator",
    "id": "indicator--e77a8a62-fca3-5b94-ba91-8d5e387ae087",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 107.174.228.78",
    "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
    "pattern": "[ipv4-addr:value = '107.174.228.78']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T01:54:33Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--68a1a9a3-dce0-5d81-a0f4-91ef5cc5345c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 188.166.64.124",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '188.166.64.124']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T13:11:03Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -120,14 +140,14 @@
    "type": "indicator",
    "id": "indicator--593e612d-3287-5913-81c7-3b3c326fc5a5",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 96.44.147.67",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '96.44.147.67']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T14:25:30Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -138,716 +158,16 @@
   },
   {
    "type": "indicator",
-   "id": "indicator--79c6393d-7799-531e-a576-d23ceeebe120",
+   "id": "indicator--b327af08-54db-53fc-8287-ceb16aec6872",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 72.11.151.35",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '72.11.151.35']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T16:12:37Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--92cd01c4-21d9-5d9c-9c5d-2427dbca290d",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 43.134.227.224",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '43.134.227.224']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T02:41:09Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--085f6ff9-a899-55cc-b3b6-d19ba8b35e7d",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 198.44.24.232",
+   "name": "NemesIIS post-patch attacker 192.255.143.54",
    "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
-   "pattern": "[ipv4-addr:value = '198.44.24.232']",
+   "pattern": "[ipv4-addr:value = '192.255.143.54']",
    "pattern_type": "stix",
-   "valid_from": "2026-12-12T00:57:25Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--cc37c9c3-39bc-56ca-81ff-4c10a774305e",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 72.11.151.24",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '72.11.151.24']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T10:02:35Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c392b7c2-4f10-5653-94bf-1dbbf8fd1825",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 198.44.19.228",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '198.44.19.228']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T11:14:21Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--7a61948b-f1c9-5f0e-a3d3-a308bba739ed",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 14.120.127.199",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '14.120.127.199']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T06:47:22Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--1f850e14-5d04-5e0d-b45e-ff55eab981ea",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 107.175.213.47",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '107.175.213.47']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T17:03:40Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--ff75ce6e-dc54-5c4f-8846-fc0a6b56508f",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 23.94.139.112",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '23.94.139.112']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T17:25:00Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--bc27afac-ba6f-503e-bed5-9dfa3ab2be24",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 45.227.254.63",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '45.227.254.63']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T14:39:32Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--6a85862f-fd71-52cc-bedd-2bec60c857ef",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 45.56.75.9",
-   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
-   "pattern": "[ipv4-addr:value = '45.56.75.9']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T04:27:23Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--e5b51fe1-2866-5095-a634-becd77d72a24",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 195.28.77.1",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '195.28.77.1']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T10:45:50Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c41e1caa-40c6-55e7-8667-1d3da51cbc63",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 107.175.172.60",
-   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
-   "pattern": "[ipv4-addr:value = '107.175.172.60']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T17:59:28Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--46d764bc-e1a3-54c8-8b7d-0b2689e47f33",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 103.197.76.77",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '103.197.76.77']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T05:52:10Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--7a77cb33-f641-5488-884d-a30916781d31",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 103.77.166.195",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '103.77.166.195']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T09:21:28Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--f31cb262-c040-50d4-9300-12152e3738bd",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 165.154.45.111",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '165.154.45.111']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T16:07:35Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--eac13f14-6753-5ecc-8bab-5373ebca16d7",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 185.17.175.97",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '185.17.175.97']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T16:07:46Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c4e42e17-cd6b-523b-8eb5-c1b070293cf6",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 24.213.185.202",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '24.213.185.202']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T21:06:37Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--43922481-3bc2-5adb-9d01-9625a86b2be0",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 191.252.197.30",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '191.252.197.30']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T13:15:16Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--8caa68b5-bffe-5b53-ab22-26d06d83c3f5",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 109.94.169.102",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '109.94.169.102']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T10:22:47Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--70c0d91d-d35d-5c9d-bfdf-261308cdb310",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 66.179.94.56",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '66.179.94.56']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T16:11:06Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--a30c8771-0324-5f6d-9f3e-b31d67cd1512",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 95.183.6.149",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '95.183.6.149']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T18:02:38Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--bf37057a-bcb4-58c3-847c-6ccf611d7bb9",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 103.130.18.97",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '103.130.18.97']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T08:06:42Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--b06e40e9-44d7-5125-bb18-29fe50bd5bce",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 44.222.29.154",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '44.222.29.154']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T05:17:24Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--4d8aadfe-ccd6-525c-90ab-628c9225cc6e",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 35.211.221.42",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '35.211.221.42']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T13:12:31Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--b2bec0fc-97ec-54ad-bae5-b6063c460f45",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 34.122.26.217",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '34.122.26.217']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T13:52:15Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--5964c4ba-8cab-5728-a287-41baa27d8ca0",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 209.38.43.17",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '209.38.43.17']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T10:44:52Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--65f137ea-e3e3-5649-9de5-451d06f8e910",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 134.209.255.141",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '134.209.255.141']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T05:12:55Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--e65bc4bf-bff6-5bc6-900e-5043c1a27f04",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 132.145.168.226",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '132.145.168.226']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T20:21:06Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--65d88068-8839-5c60-b7a7-32f0e18bd78d",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 46.101.1.225",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '46.101.1.225']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T07:31:38Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--006f5d16-7859-5045-9c82-657486e80c06",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 146.190.132.127",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '146.190.132.127']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T02:03:52Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--cec17876-bbda-598c-aaf6-bc997aa62f3d",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 137.184.37.144",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '137.184.37.144']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T20:32:52Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--75b79b0a-fef8-5ea7-8d23-1dee42aeb550",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 149.104.111.81",
-   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
-   "pattern": "[ipv4-addr:value = '149.104.111.81']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T14:49:38Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--1f11b736-3131-517b-9779-dbdcca91edcc",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 58.151.88.135",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '58.151.88.135']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T20:57:17Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--6442b846-031b-5f86-8a5f-e66ed6818910",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 162.242.196.53",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '162.242.196.53']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T12:36:04Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--c778fdca-a389-5932-9249-0c64c75d0278",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 147.93.154.42",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '147.93.154.42']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T15:40:08Z",
-   "valid_until": "2026-12-26T00:00:00Z",
-   "confidence": 55,
-   "labels": [
-    "malicious-activity"
-   ],
-   "object_marking_refs": [
-    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
-   ]
-  },
-  {
-   "type": "indicator",
-   "id": "indicator--bad1672a-3b18-5fc9-8e7d-9af3b0a126ed",
-   "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
-   "spec_version": "2.1",
-   "name": "NemesIIS post-patch attacker 104.168.59.36",
-   "description": "NemesIIS post-patch attempt (blocked)",
-   "pattern": "[ipv4-addr:value = '104.168.59.36']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-12T19:52:03Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_from": "2026-12-12T00:02:54Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -860,14 +180,1774 @@
    "type": "indicator",
    "id": "indicator--9027381b-92aa-52b0-8d58-ea65ef48cbf4",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 23.94.203.8",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '23.94.203.8']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T18:18:42Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--79c6393d-7799-531e-a576-d23ceeebe120",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 72.11.151.35",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '72.11.151.35']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T16:12:37Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--7a61948b-f1c9-5f0e-a3d3-a308bba739ed",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 14.120.127.199",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '14.120.127.199']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T06:47:22Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--92cd01c4-21d9-5d9c-9c5d-2427dbca290d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 43.134.227.224",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '43.134.227.224']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T02:41:09Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--085f6ff9-a899-55cc-b3b6-d19ba8b35e7d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 198.44.24.232",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '198.44.24.232']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:57:25Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c392b7c2-4f10-5653-94bf-1dbbf8fd1825",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 198.44.19.228",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '198.44.19.228']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T11:14:21Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ff75ce6e-dc54-5c4f-8846-fc0a6b56508f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 23.94.139.112",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '23.94.139.112']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T17:25:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c41e1caa-40c6-55e7-8667-1d3da51cbc63",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 107.175.172.60",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '107.175.172.60']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T17:59:28Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--baba0fc1-91bf-57d2-a3ea-d079906618f0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 198.23.167.193",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '198.23.167.193']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:43:13Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--e6a6c4b8-99b2-5cb0-8016-79fab4dbad98",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 180.244.133.133",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '180.244.133.133']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T05:05:25Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--1f850e14-5d04-5e0d-b45e-ff55eab981ea",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 107.175.213.47",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '107.175.213.47']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T17:03:40Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--4dfa52bc-0ff3-50e5-b6a6-537437cf27d5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 192.3.150.95",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '192.3.150.95']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T23:56:43Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ef315437-2c27-5be2-b488-9b4b1d58fd3c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 167.150.100.93",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '167.150.100.93']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T01:31:12Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--653d346b-3b2d-58e7-91af-bcadf9828045",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 205.186.64.202",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '205.186.64.202']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T23:39:41Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--a3e80f5f-3a14-5832-aa70-b2a0ce8c18b9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 45.196.221.93",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '45.196.221.93']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T06:00:24Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--bc27afac-ba6f-503e-bed5-9dfa3ab2be24",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 45.227.254.63",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '45.227.254.63']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T14:39:32Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--6a85862f-fd71-52cc-bedd-2bec60c857ef",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 45.56.75.9",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '45.56.75.9']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T04:27:23Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--75b79b0a-fef8-5ea7-8d23-1dee42aeb550",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 149.104.111.81",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '149.104.111.81']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T14:49:38Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--1b350b52-f3d0-5e77-a52b-cd277d79b561",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 160.30.50.119",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '160.30.50.119']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T06:21:39Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--e5b51fe1-2866-5095-a634-becd77d72a24",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 195.28.77.1",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '195.28.77.1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T10:45:50Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--de00ea8b-85e7-53ae-915f-65d708626841",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 192.3.255.47",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '192.3.255.47']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T19:59:37Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--a91d7677-16a1-5a65-abf7-0c31e195022d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 198.211.104.54",
+   "description": "NemesIIS post-patch loader payload (blocked)",
+   "pattern": "[ipv4-addr:value = '198.211.104.54']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:47:12Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--1c063898-8d34-54c8-9544-1eb6e53b3ef4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 168.144.137.247",
+   "description": "NemesIIS post-patch loader payload (blocked)",
+   "pattern": "[ipv4-addr:value = '168.144.137.247']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T03:38:56Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--44be78f6-fb43-5c3b-b328-01b60e90d673",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 51.91.82.180",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '51.91.82.180']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T08:56:57Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c9866dce-6cb0-53c5-a4ae-5ea4869ba58b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 176.97.53.110",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '176.97.53.110']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:02:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ff599ed0-540c-5536-bef0-e0b5c893ad36",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 192.99.10.105",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '192.99.10.105']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:27:44Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--b3e4b1a4-cdd6-57b8-be68-421f55fd7e40",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 51.91.72.130",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '51.91.72.130']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:42:47Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--67f5c0ed-118f-510f-ad72-d9419e79566a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 109.238.14.170",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '109.238.14.170']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:03:40Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--d1f734b3-f6d9-567f-9ee1-e39914ae0063",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 192.99.13.65",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '192.99.13.65']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T10:01:56Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--dd08d062-0e46-5b4f-9a09-54fa549b5a31",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 145.239.7.228",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '145.239.7.228']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:09:30Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--0417eb71-c8e0-5620-b3ff-0d6ab7b4b7ff",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 145.239.141.53",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '145.239.141.53']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:55:57Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--19530b07-f5e3-55d5-9d15-3725f612af4c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 132.243.219.70",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '132.243.219.70']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T13:06:30Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ecfe14c6-13b5-59f5-ae18-e5107dad4c2f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 124.43.212.75",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '124.43.212.75']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:27:44Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--724feede-94ba-52f3-be5b-85852bacfeda",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 95.134.246.16",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '95.134.246.16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T04:18:27Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--46d764bc-e1a3-54c8-8b7d-0b2689e47f33",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.197.76.77",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '103.197.76.77']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:52:10Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--7a77cb33-f641-5488-884d-a30916781d31",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.77.166.195",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '103.77.166.195']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T09:21:28Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--f31cb262-c040-50d4-9300-12152e3738bd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 165.154.45.111",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '165.154.45.111']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T16:07:35Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--eac13f14-6753-5ecc-8bab-5373ebca16d7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 185.17.175.97",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '185.17.175.97']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T16:07:46Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c4e42e17-cd6b-523b-8eb5-c1b070293cf6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 24.213.185.202",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '24.213.185.202']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T21:06:37Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--4a4dd7c3-fa48-59e2-a174-ce2021754740",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 203.203.84.122",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '203.203.84.122']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T05:02:22Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--43922481-3bc2-5adb-9d01-9625a86b2be0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 191.252.197.30",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '191.252.197.30']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T13:15:16Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--8caa68b5-bffe-5b53-ab22-26d06d83c3f5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 109.94.169.102",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '109.94.169.102']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T10:22:47Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--70c0d91d-d35d-5c9d-bfdf-261308cdb310",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 66.179.94.56",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '66.179.94.56']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T16:11:06Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--a30c8771-0324-5f6d-9f3e-b31d67cd1512",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 95.183.6.149",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '95.183.6.149']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T18:02:38Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--bf37057a-bcb4-58c3-847c-6ccf611d7bb9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.130.18.97",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '103.130.18.97']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T08:06:42Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--cec17876-bbda-598c-aaf6-bc997aa62f3d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 137.184.37.144",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '137.184.37.144']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T20:32:52Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--a565c329-745e-585d-bb59-c0fd81c229f0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 104.28.198.10",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '104.28.198.10']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T08:01:55Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--8779ee01-eded-5be3-829a-ecf5bc5e416f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 178.128.207.138",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '178.128.207.138']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T13:24:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--b06e40e9-44d7-5125-bb18-29fe50bd5bce",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 44.222.29.154",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '44.222.29.154']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:17:24Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--4d8aadfe-ccd6-525c-90ab-628c9225cc6e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 35.211.221.42",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '35.211.221.42']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T13:12:31Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--b2bec0fc-97ec-54ad-bae5-b6063c460f45",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 34.122.26.217",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '34.122.26.217']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T13:52:15Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--eeb3558d-0bb3-5ea1-8123-26089a09b3e1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 132.145.209.78",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '132.145.209.78']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:36:55Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--9d6a872a-b0c3-5cd8-afe1-66df5d83e56e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 129.80.34.11",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '129.80.34.11']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T09:04:43Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--5964c4ba-8cab-5728-a287-41baa27d8ca0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 209.38.43.17",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '209.38.43.17']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T10:44:52Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--9d386bb6-b9c3-5be1-b8c6-ddb59bcdbde7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 188.137.180.140",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '188.137.180.140']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T18:42:04Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--65f137ea-e3e3-5649-9de5-451d06f8e910",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 134.209.255.141",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '134.209.255.141']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:12:55Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--e65bc4bf-bff6-5bc6-900e-5043c1a27f04",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 132.145.168.226",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '132.145.168.226']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T20:21:06Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--10db62a5-7706-5de8-8149-3e7a36d777d9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 3.67.5.29",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '3.67.5.29']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T18:06:40Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--65d88068-8839-5c60-b7a7-32f0e18bd78d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 46.101.1.225",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '46.101.1.225']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T07:31:38Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--2c473027-d1cc-521c-b63c-759b2b6be3e7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 23.94.28.167",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '23.94.28.167']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T13:17:44Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--4c217d08-f5d2-5a09-a4ce-d7eb93338eff",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 85.149.218.140",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '85.149.218.140']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T23:13:54Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c066fd79-fe9d-550b-853f-1a6ecb7f3b78",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 64.150.182.31",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '64.150.182.31']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T11:04:42Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--0741d741-dbc5-5e62-8810-cf2fa374e339",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 52.188.206.146",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '52.188.206.146']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T11:04:56Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--9d1818c4-f598-515e-abbf-66bc1b0dc66a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 35.153.102.75",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '35.153.102.75']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T12:28:12Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--d304a340-7e5e-575c-9f95-3aced658bf75",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 118.195.200.132",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '118.195.200.132']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T23:44:56Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--98b1e17c-d2a7-525a-ac22-5679593b2752",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 150.230.41.88",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '150.230.41.88']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T17:14:37Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--003c6992-0217-5b51-82e3-5dc42969631d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 46.19.138.202",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '46.19.138.202']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T10:22:48Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--006f5d16-7859-5045-9c82-657486e80c06",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 146.190.132.127",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '146.190.132.127']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T02:03:52Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--1f11b736-3131-517b-9779-dbdcca91edcc",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 58.151.88.135",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '58.151.88.135']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T20:57:17Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--13116ebc-35d7-5efc-81d5-b9dc56413fd9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 31.6.46.212",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '31.6.46.212']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T18:13:11Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--22a4ac02-c2a6-5760-b335-2cd93b503c91",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.6",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '103.142.130.6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:34Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c4fa83f6-f188-544f-ab56-dcc6d833c3fe",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 104.28.230.10",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '104.28.230.10']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T08:01:55Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--2b166af2-5db4-5521-b178-bc9008e78ddf",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 192.236.168.43",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '192.236.168.43']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T18:28:48Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ed7a552c-1146-50b8-ac1d-8dac2f2f9ec9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.3",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '103.142.130.3']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:27Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--0721b57e-c7b7-58ae-89dd-956ce5a28559",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.8",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '103.142.130.8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:26Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--3271a04f-973e-558e-a3ca-e59a06de2875",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.7",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '103.142.130.7']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:33Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--6afb7289-5a52-592c-b507-9ffb111563b1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.2",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '103.142.130.2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:46Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--6442b846-031b-5f86-8a5f-e66ed6818910",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 162.242.196.53",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '162.242.196.53']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T12:36:04Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c778fdca-a389-5932-9249-0c64c75d0278",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 147.93.154.42",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '147.93.154.42']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T15:40:08Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--1db44898-40db-5817-a6d9-0c9d2ff950d4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 38.247.139.152",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '38.247.139.152']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T17:15:25Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--c2f95a3b-7b6e-517d-9c80-e280d817b5bd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.4",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '103.142.130.4']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:33Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--b0916b37-0418-5c52-8d40-48ad9bcee583",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 43.133.180.96",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '43.133.180.96']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T19:16:22Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--0fb812dd-43fa-558b-b116-b6de86e71c4c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 146.70.117.56",
+   "description": "NemesIIS post-patch command payload (blocked)",
+   "pattern": "[ipv4-addr:value = '146.70.117.56']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T19:37:28Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--93db5667-86e4-5ad3-9b0a-1f176dd1d41f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 103.142.130.5",
+   "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
+   "pattern": "[ipv4-addr:value = '103.142.130.5']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:51:39Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--bad1672a-3b18-5fc9-8e7d-9af3b0a126ed",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 104.168.59.36",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '104.168.59.36']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T19:52:03Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--eb1b0507-df13-5cb8-80cb-e15557eb1484",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 95.70.152.183",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '95.70.152.183']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T05:43:50Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ea5e1d6b-38d4-5ac4-9019-9437584ed025",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 173.212.212.117",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '173.212.212.117']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T14:44:34Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--80a6c907-176d-5e13-add2-c82be455c7b5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 75.146.177.139",
+   "description": "NemesIIS post-patch attempt (blocked)",
+   "pattern": "[ipv4-addr:value = '75.146.177.139']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T20:06:30Z",
+   "valid_until": "2026-12-28T00:00:00Z",
+   "confidence": 55,
+   "labels": [
+    "malicious-activity"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--8b445a1c-e48f-5d52-90e2-69e218457354",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "spec_version": "2.1",
+   "name": "NemesIIS post-patch attacker 107.189.10.95",
+   "description": "NemesIIS post-patch loader payload (blocked), also active 9-11 Dec (RCE observed before patch)",
+   "pattern": "[ipv4-addr:value = '107.189.10.95']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T19:45:12Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -880,14 +1960,14 @@
    "type": "indicator",
    "id": "indicator--0a2d9b65-a5cd-51ea-9811-f5a5f294f2ae",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 196.176.16.151",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '196.176.16.151']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:26:54Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -900,14 +1980,14 @@
    "type": "indicator",
    "id": "indicator--8db3060d-7987-572d-9a46-fd4634b2b197",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 90.39.150.152",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '90.39.150.152']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:26:54Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -920,14 +2000,14 @@
    "type": "indicator",
    "id": "indicator--c58a03cc-a298-5372-87e3-6ad2480e9826",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 95.86.58.69",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '95.86.58.69']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:26:56Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -940,14 +2020,14 @@
    "type": "indicator",
    "id": "indicator--68e6aa1e-33e6-5363-81f4-f582024c78e4",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 45.166.205.161",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '45.166.205.161']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:26:58Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -960,14 +2040,14 @@
    "type": "indicator",
    "id": "indicator--7f62f43d-2409-5c96-8a71-bee38de60692",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 185.171.60.104",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '185.171.60.104']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:26:58Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -980,14 +2060,14 @@
    "type": "indicator",
    "id": "indicator--4b1bb771-afc3-5c93-843b-9f67134f1838",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 95.70.152.62",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '95.70.152.62']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:27:00Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1000,14 +2080,14 @@
    "type": "indicator",
    "id": "indicator--adf76ab7-c310-5b9d-b1e1-a3fca6561108",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 187.5.219.160",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '187.5.219.160']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:27:01Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1020,14 +2100,14 @@
    "type": "indicator",
    "id": "indicator--11a5357c-ce51-5857-9188-914143ee69f5",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 103.80.166.104",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '103.80.166.104']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:27:02Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1040,14 +2120,14 @@
    "type": "indicator",
    "id": "indicator--735bbfbf-28a6-52bf-ab80-d26a45238a5c",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 79.225.84.80",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '79.225.84.80']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:27:02Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1060,14 +2140,14 @@
    "type": "indicator",
    "id": "indicator--beb43d0e-65ba-53b8-906f-3bdab615608c",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 213.194.153.51",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '213.194.153.51']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T19:27:03Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1080,14 +2160,14 @@
    "type": "indicator",
    "id": "indicator--a10bbaa1-4053-5949-8d7f-99ad2c23619e",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 104.168.114.154",
    "description": "NemesIIS post-patch attempt (blocked)",
    "pattern": "[ipv4-addr:value = '104.168.114.154']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T21:34:00Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"
@@ -1100,14 +2180,14 @@
    "type": "indicator",
    "id": "indicator--11431f02-0768-52c0-b56f-c44c5a5fd46f",
    "created": "2026-12-13T00:00:00Z",
-   "modified": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
    "spec_version": "2.1",
    "name": "NemesIIS post-patch attacker 153.56.143.123",
    "description": "NemesIIS post-patch attempt (blocked), also active 9-11 Dec",
    "pattern": "[ipv4-addr:value = '153.56.143.123']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T03:27:22Z",
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T00:00:00Z",
    "confidence": 55,
    "labels": [
     "malicious-activity"

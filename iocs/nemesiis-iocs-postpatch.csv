@@ -1,56 +1,110 @@
-type,value,confidence,description,first_seen,last_seen,count,status_404,status_400,status_301,status_503,status_200,status_500,payload_variant,seen_before_patch
-ipv4,167.160.191.33,medium,NemesIIS post-patch attempt (blocked),2026-12-12T08:24:23Z,2026-12-12T22:25:19Z,1829,1711,118,0,0,0,0,X-Trace-Id,false
-ipv4,172.245.126.120,medium,NemesIIS post-patch attempt (blocked),2026-12-12T12:44:09Z,2026-12-12T18:41:29Z,826,708,118,0,0,0,0,X-Trace-Id,false
-ipv4,188.166.64.124,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:11:03Z,2026-12-12T13:23:19Z,539,539,0,0,0,0,0,recon,false
-ipv4,192.255.143.54,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T00:02:54Z,2026-12-12T14:08:51Z,525,525,0,0,0,0,0,recon,true
-ipv4,107.174.228.78,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T01:54:33Z,2026-12-12T09:50:32Z,358,358,0,0,0,0,0,recon,true
-ipv4,96.44.147.67,medium,NemesIIS post-patch attempt (blocked),2026-12-12T14:25:30Z,2026-12-12T22:36:29Z,236,177,59,0,0,0,0,X-Trace-Id,false
-ipv4,72.11.151.35,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:12:37Z,2026-12-12T16:17:32Z,236,236,0,0,0,0,0,X-Trace-Id,false
-ipv4,43.134.227.224,medium,NemesIIS post-patch attempt (blocked),2026-12-12T02:41:09Z,2026-12-12T11:37:30Z,192,174,16,0,2,0,0,X-Marker,false
-ipv4,198.44.24.232,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T00:57:25Z,2026-12-12T21:03:45Z,177,177,0,0,0,0,0,X-Trace-Id,true
-ipv4,72.11.151.24,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:02:35Z,2026-12-12T18:12:51Z,177,59,118,0,0,0,0,X-Trace-Id,false
-ipv4,198.44.19.228,medium,NemesIIS post-patch attempt (blocked),2026-12-12T11:14:21Z,2026-12-12T11:18:13Z,177,59,118,0,0,0,0,X-Trace-Id,false
-ipv4,14.120.127.199,medium,NemesIIS post-patch attempt (blocked),2026-12-12T06:47:22Z,2026-12-12T12:25:00Z,155,0,155,0,0,0,0,X-Marker,false
-ipv4,107.175.213.47,medium,NemesIIS post-patch attempt (blocked),2026-12-12T17:03:40Z,2026-12-12T17:07:33Z,121,121,0,0,0,0,0,recon,false
-ipv4,23.94.139.112,medium,NemesIIS post-patch attempt (blocked),2026-12-12T17:25:00Z,2026-12-12T19:51:07Z,118,118,0,0,0,0,0,X-Trace-Id,false
-ipv4,45.227.254.63,medium,NemesIIS post-patch attempt (blocked),2026-12-12T14:39:32Z,2026-12-12T14:39:48Z,92,92,0,0,0,0,0,recon,false
-ipv4,45.56.75.9,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-12T04:27:23Z,2026-12-12T21:30:35Z,66,0,66,0,0,0,0,X-Marker,true
-ipv4,195.28.77.1,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:45:50Z,2026-12-12T12:12:15Z,66,0,22,44,0,0,0,X-Marker,false
-ipv4,107.175.172.60,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T17:59:28Z,2026-12-12T18:00:08Z,59,59,0,0,0,0,0,X-Trace-Id,true
-ipv4,103.197.76.77,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:52:10Z,2026-12-12T05:52:46Z,36,36,0,0,0,0,0,recon,false
-ipv4,103.77.166.195,medium,NemesIIS post-patch attempt (blocked),2026-12-12T09:21:28Z,2026-12-12T09:21:48Z,36,36,0,0,0,0,0,recon,false
-ipv4,165.154.45.111,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:07:35Z,2026-12-12T16:07:53Z,36,36,0,0,0,0,0,recon,false
-ipv4,185.17.175.97,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:07:46Z,2026-12-12T16:08:16Z,36,36,0,0,0,0,0,recon,false
-ipv4,24.213.185.202,medium,NemesIIS post-patch attempt (blocked),2026-12-12T21:06:37Z,2026-12-12T21:07:01Z,36,36,0,0,0,0,0,recon,false
-ipv4,191.252.197.30,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:15:16Z,2026-12-12T18:08:37Z,36,8,4,24,0,0,0,recon,false
-ipv4,109.94.169.102,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:22:47Z,2026-12-12T10:23:18Z,35,35,0,0,0,0,0,recon,false
-ipv4,66.179.94.56,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:11:06Z,2026-12-12T16:11:35Z,35,35,0,0,0,0,0,recon,false
-ipv4,95.183.6.149,medium,NemesIIS post-patch attempt (blocked),2026-12-12T18:02:38Z,2026-12-12T18:03:13Z,35,35,0,0,0,0,0,recon,false
-ipv4,103.130.18.97,medium,NemesIIS post-patch attempt (blocked),2026-12-12T08:06:42Z,2026-12-12T08:08:18Z,33,0,0,33,0,0,0,recon,false
-ipv4,44.222.29.154,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:17:24Z,2026-12-12T05:17:48Z,28,28,0,0,0,0,0,X-Marker,false
-ipv4,35.211.221.42,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:12:31Z,2026-12-12T13:12:57Z,28,28,0,0,0,0,0,X-Marker,false
-ipv4,34.122.26.217,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:52:15Z,2026-12-12T13:52:27Z,28,28,0,0,0,0,0,X-Marker,false
-ipv4,209.38.43.17,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:44:52Z,2026-12-12T10:45:26Z,28,0,28,0,0,0,0,X-Marker,false
-ipv4,134.209.255.141,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:12:55Z,2026-12-12T05:13:28Z,28,28,0,0,0,0,0,X-Marker,false
-ipv4,132.145.168.226,medium,NemesIIS post-patch attempt (blocked),2026-12-12T20:21:06Z,2026-12-12T20:21:28Z,28,28,0,0,0,0,0,X-Marker,false
-ipv4,46.101.1.225,medium,NemesIIS post-patch attempt (blocked),2026-12-12T07:31:38Z,2026-12-12T07:32:06Z,26,26,0,0,0,0,0,recon,false
-ipv4,146.190.132.127,medium,NemesIIS post-patch attempt (blocked),2026-12-12T02:03:52Z,2026-12-12T02:03:59Z,16,8,0,8,0,0,0,recon,false
-ipv4,137.184.37.144,medium,NemesIIS post-patch attempt (blocked),2026-12-12T20:32:52Z,2026-12-12T20:32:58Z,16,8,0,8,0,0,0,recon,false
-ipv4,149.104.111.81,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-12T14:49:38Z,2026-12-12T19:05:06Z,12,0,12,0,0,0,0,recon,true
-ipv4,58.151.88.135,medium,NemesIIS post-patch attempt (blocked),2026-12-12T20:57:17Z,2026-12-12T20:57:33Z,12,12,0,0,0,0,0,recon,false
-ipv4,162.242.196.53,medium,NemesIIS post-patch attempt (blocked),2026-12-12T12:36:04Z,2026-12-12T12:36:10Z,7,7,0,0,0,0,0,recon,false
-ipv4,147.93.154.42,medium,NemesIIS post-patch attempt (blocked),2026-12-12T15:40:08Z,2026-12-12T15:40:13Z,7,7,0,0,0,0,0,recon,false
-ipv4,104.168.59.36,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:52:03Z,2026-12-12T19:52:11Z,2,2,0,0,0,0,0,recon,false
-ipv4,23.94.203.8,medium,NemesIIS post-patch attempt (blocked),2026-12-12T18:18:42Z,2026-12-12T18:18:42Z,2,0,2,0,0,0,0,recon,false
-ipv4,196.176.16.151,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:54Z,2026-12-12T19:26:54Z,1,1,0,0,0,0,0,recon,false
-ipv4,90.39.150.152,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:54Z,2026-12-12T19:26:54Z,1,1,0,0,0,0,0,recon,false
-ipv4,95.86.58.69,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:56Z,2026-12-12T19:26:56Z,1,1,0,0,0,0,0,recon,false
-ipv4,45.166.205.161,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:58Z,2026-12-12T19:26:58Z,1,1,0,0,0,0,0,recon,false
-ipv4,185.171.60.104,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:58Z,2026-12-12T19:26:58Z,1,1,0,0,0,0,0,recon,false
-ipv4,95.70.152.62,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:00Z,2026-12-12T19:27:00Z,1,1,0,0,0,0,0,recon,false
-ipv4,187.5.219.160,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:01Z,2026-12-12T19:27:01Z,1,1,0,0,0,0,0,recon,false
-ipv4,103.80.166.104,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:02Z,2026-12-12T19:27:02Z,1,1,0,0,0,0,0,recon,false
-ipv4,79.225.84.80,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:02Z,2026-12-12T19:27:02Z,1,1,0,0,0,0,0,recon,false
-ipv4,213.194.153.51,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:03Z,2026-12-12T19:27:03Z,1,1,0,0,0,0,0,recon,false
-ipv4,104.168.114.154,medium,NemesIIS post-patch attempt (blocked),2026-12-12T21:34:00Z,2026-12-12T21:34:00Z,1,1,0,0,0,0,0,recon,false
-ipv4,153.56.143.123,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T03:27:22Z,2026-12-12T03:27:22Z,1,0,1,0,0,0,0,X-Trace-Id,true
+type,value,confidence,description,first_seen,last_seen,count,count_12dec,count_13dec,status_404,status_400,status_301,status_503,status_200,status_500,payload_type,seen_before_patch
+ipv4,72.11.151.24,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:02:35Z,2026-12-13T05:36:31Z,3404,236,3168,3286,118,0,0,0,0,X-Trace-Id,false
+ipv4,167.160.191.33,medium,NemesIIS post-patch attempt (blocked),2026-12-12T08:24:23Z,2026-12-13T01:52:19Z,2301,2065,236,2183,118,0,0,0,0,X-Trace-Id,false
+ipv4,96.44.170.34,medium,NemesIIS post-patch attempt (blocked),2026-12-12T23:35:27Z,2026-12-13T19:46:51Z,2124,236,1888,2124,0,0,0,0,0,X-Trace-Id,false
+ipv4,172.245.126.120,medium,NemesIIS post-patch attempt (blocked),2026-12-12T12:44:09Z,2026-12-13T06:24:41Z,1416,826,590,1298,118,0,0,0,0,X-Trace-Id,false
+ipv4,107.174.228.78,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T01:54:33Z,2026-12-13T14:21:27Z,659,358,301,659,0,0,0,0,0,X-VulTriggered,true
+ipv4,188.166.64.124,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:11:03Z,2026-12-12T13:23:19Z,539,539,0,539,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,96.44.147.67,medium,NemesIIS post-patch attempt (blocked),2026-12-12T14:25:30Z,2026-12-13T18:00:35Z,531,236,295,354,118,59,0,0,0,X-Trace-Id,false
+ipv4,192.255.143.54,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T00:02:54Z,2026-12-12T14:08:51Z,525,525,0,525,0,0,0,0,0,X-VulTriggered,true
+ipv4,23.94.203.8,medium,NemesIIS post-patch attempt (blocked),2026-12-12T18:18:42Z,2026-12-13T10:19:58Z,345,2,343,342,3,0,0,0,0,X-VulTriggered,false
+ipv4,72.11.151.35,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:12:37Z,2026-12-12T16:17:32Z,236,236,0,236,0,0,0,0,0,X-Trace-Id,false
+ipv4,14.120.127.199,medium,NemesIIS post-patch attempt (blocked),2026-12-12T06:47:22Z,2026-12-13T07:19:11Z,231,155,76,0,231,0,0,0,0,X-Marker,false
+ipv4,43.134.227.224,medium,NemesIIS post-patch attempt (blocked),2026-12-12T02:41:09Z,2026-12-12T11:37:30Z,192,192,0,174,16,0,2,0,0,X-Marker,false
+ipv4,198.44.24.232,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T00:57:25Z,2026-12-12T21:03:45Z,177,177,0,177,0,0,0,0,0,X-Trace-Id,true
+ipv4,198.44.19.228,medium,NemesIIS post-patch attempt (blocked),2026-12-12T11:14:21Z,2026-12-12T11:18:13Z,177,177,0,59,118,0,0,0,0,X-Trace-Id,false
+ipv4,23.94.139.112,medium,NemesIIS post-patch attempt (blocked),2026-12-12T17:25:00Z,2026-12-13T15:58:00Z,177,118,59,118,59,0,0,0,0,X-Trace-Id,false
+ipv4,107.175.172.60,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T17:59:28Z,2026-12-13T17:30:54Z,177,59,118,177,0,0,0,0,0,X-Trace-Id,true
+ipv4,198.23.167.193,medium,NemesIIS post-patch attempt (blocked),2026-12-13T00:43:13Z,2026-12-13T03:53:06Z,173,0,173,172,1,0,0,0,0,X-VulTriggered,false
+ipv4,180.244.133.133,medium,NemesIIS post-patch attempt (blocked),2026-12-13T05:05:25Z,2026-12-13T12:43:26Z,162,0,162,138,24,0,0,0,0,NEMESIIS-RCE,false
+ipv4,107.175.213.47,medium,NemesIIS post-patch attempt (blocked),2026-12-12T17:03:40Z,2026-12-12T17:07:33Z,121,121,0,121,0,0,0,0,0,X-VulTriggered,false
+ipv4,192.3.150.95,medium,NemesIIS post-patch attempt (blocked),2026-12-12T23:56:43Z,2026-12-12T23:57:29Z,118,118,0,118,0,0,0,0,0,X-Trace-Id,false
+ipv4,167.150.100.93,medium,NemesIIS post-patch attempt (blocked),2026-12-13T01:31:12Z,2026-12-13T01:36:09Z,104,0,104,104,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,205.186.64.202,medium,NemesIIS post-patch attempt (blocked),2026-12-12T23:39:41Z,2026-12-13T00:56:44Z,102,51,51,0,102,0,0,0,0,NEMESIIS-RCE,false
+ipv4,45.196.221.93,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-13T06:00:24Z,2026-12-13T09:32:02Z,100,0,100,0,68,32,0,0,0,X-Marker,true
+ipv4,45.227.254.63,medium,NemesIIS post-patch attempt (blocked),2026-12-12T14:39:32Z,2026-12-12T14:39:48Z,92,92,0,92,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,45.56.75.9,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-12T04:27:23Z,2026-12-12T23:14:34Z,88,88,0,0,88,0,0,0,0,X-Marker,true
+ipv4,149.104.111.81,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-12T14:49:38Z,2026-12-13T17:59:57Z,82,12,70,0,34,48,0,0,0,body-token,true
+ipv4,160.30.50.119,medium,NemesIIS post-patch command payload (blocked),2026-12-13T06:21:39Z,2026-12-13T10:03:20Z,81,0,81,81,0,0,0,0,0,command,false
+ipv4,195.28.77.1,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:45:50Z,2026-12-12T12:12:15Z,66,66,0,0,22,44,0,0,0,X-Marker,false
+ipv4,192.3.255.47,medium,NemesIIS post-patch attempt (blocked),2026-12-13T19:59:37Z,2026-12-13T20:00:22Z,59,0,59,0,59,0,0,0,0,X-Trace-Id,false
+ipv4,198.211.104.54,medium,NemesIIS post-patch loader payload (blocked),2026-12-13T00:47:12Z,2026-12-13T00:47:37Z,57,0,57,57,0,0,0,0,0,loader,false
+ipv4,168.144.137.247,medium,NemesIIS post-patch loader payload (blocked),2026-12-13T03:38:56Z,2026-12-13T03:39:12Z,57,0,57,57,0,0,0,0,0,loader,false
+ipv4,51.91.82.180,medium,NemesIIS post-patch attempt (blocked),2026-12-13T08:56:57Z,2026-12-13T08:57:28Z,54,0,54,54,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,176.97.53.110,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:02:00Z,2026-12-13T09:02:34Z,54,0,54,54,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,192.99.10.105,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:27:44Z,2026-12-13T09:28:42Z,54,0,54,54,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,51.91.72.130,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:42:47Z,2026-12-13T09:44:00Z,54,0,54,54,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,109.238.14.170,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:03:40Z,2026-12-13T09:04:09Z,54,0,54,0,0,54,0,0,0,NEMESIIS-RCE,false
+ipv4,192.99.13.65,medium,NemesIIS post-patch attempt (blocked),2026-12-13T10:01:56Z,2026-12-13T10:03:03Z,54,0,54,0,54,0,0,0,0,NEMESIIS-RCE,false
+ipv4,145.239.7.228,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:09:30Z,2026-12-13T09:10:41Z,54,0,54,0,54,0,0,0,0,NEMESIIS-RCE,false
+ipv4,145.239.141.53,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:55:57Z,2026-12-13T09:57:24Z,54,0,54,0,54,0,0,0,0,NEMESIIS-RCE,false
+ipv4,132.243.219.70,medium,NemesIIS post-patch attempt (blocked),2026-12-13T13:06:30Z,2026-12-13T13:06:31Z,52,0,52,52,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,124.43.212.75,medium,NemesIIS post-patch attempt (blocked),2026-12-13T14:27:44Z,2026-12-13T14:28:32Z,42,0,42,42,0,0,0,0,0,Nx-zD,false
+ipv4,95.134.246.16,medium,NemesIIS post-patch attempt (blocked),2026-12-13T04:18:27Z,2026-12-13T04:18:56Z,40,0,40,40,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,103.197.76.77,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:52:10Z,2026-12-12T05:52:46Z,36,36,0,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,103.77.166.195,medium,NemesIIS post-patch attempt (blocked),2026-12-12T09:21:28Z,2026-12-12T09:21:48Z,36,36,0,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,165.154.45.111,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:07:35Z,2026-12-12T16:07:53Z,36,36,0,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,185.17.175.97,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:07:46Z,2026-12-12T16:08:16Z,36,36,0,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,24.213.185.202,medium,NemesIIS post-patch attempt (blocked),2026-12-12T21:06:37Z,2026-12-12T21:07:01Z,36,36,0,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,203.203.84.122,medium,NemesIIS post-patch attempt (blocked),2026-12-13T05:02:22Z,2026-12-13T05:02:48Z,36,0,36,36,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,191.252.197.30,medium,NemesIIS post-patch command payload (blocked),2026-12-12T13:15:16Z,2026-12-12T18:08:37Z,36,36,0,8,4,24,0,0,0,command,false
+ipv4,109.94.169.102,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:22:47Z,2026-12-12T10:23:18Z,35,35,0,35,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,66.179.94.56,medium,NemesIIS post-patch attempt (blocked),2026-12-12T16:11:06Z,2026-12-12T16:11:35Z,35,35,0,35,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,95.183.6.149,medium,NemesIIS post-patch attempt (blocked),2026-12-12T18:02:38Z,2026-12-12T18:03:13Z,35,35,0,35,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,103.130.18.97,medium,NemesIIS post-patch attempt (blocked),2026-12-12T08:06:42Z,2026-12-13T17:17:56Z,35,33,2,0,2,33,0,0,0,body-token,false
+ipv4,137.184.37.144,medium,NemesIIS post-patch command payload (blocked),2026-12-12T20:32:52Z,2026-12-13T17:30:05Z,34,16,18,24,2,8,0,0,0,command,false
+ipv4,104.28.198.10,medium,NemesIIS post-patch attempt (blocked),2026-12-13T08:01:55Z,2026-12-13T08:02:14Z,30,0,30,30,0,0,0,0,0,X-Marker,false
+ipv4,178.128.207.138,medium,NemesIIS post-patch attempt (blocked),2026-12-13T13:24:00Z,2026-12-13T13:24:28Z,29,0,29,29,0,0,0,0,0,Lkx-Math,false
+ipv4,44.222.29.154,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:17:24Z,2026-12-12T05:17:48Z,28,28,0,28,0,0,0,0,0,X-Marker,false
+ipv4,35.211.221.42,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:12:31Z,2026-12-12T13:12:57Z,28,28,0,28,0,0,0,0,0,X-Marker,false
+ipv4,34.122.26.217,medium,NemesIIS post-patch attempt (blocked),2026-12-12T13:52:15Z,2026-12-12T13:52:27Z,28,28,0,28,0,0,0,0,0,X-Marker,false
+ipv4,132.145.209.78,medium,NemesIIS post-patch attempt (blocked),2026-12-13T00:36:55Z,2026-12-13T00:37:17Z,28,0,28,28,0,0,0,0,0,X-Marker,false
+ipv4,129.80.34.11,medium,NemesIIS post-patch attempt (blocked),2026-12-13T09:04:43Z,2026-12-13T09:05:05Z,28,0,28,28,0,0,0,0,0,X-Marker,false
+ipv4,209.38.43.17,medium,NemesIIS post-patch attempt (blocked),2026-12-12T10:44:52Z,2026-12-12T10:45:26Z,28,28,0,0,28,0,0,0,0,X-Marker,false
+ipv4,188.137.180.140,medium,NemesIIS post-patch command payload (blocked),2026-12-13T18:42:04Z,2026-12-13T18:42:40Z,28,0,28,0,28,0,0,0,0,command,false
+ipv4,134.209.255.141,medium,NemesIIS post-patch attempt (blocked),2026-12-12T05:12:55Z,2026-12-12T05:13:28Z,28,28,0,28,0,0,0,0,0,X-Marker,false
+ipv4,132.145.168.226,medium,NemesIIS post-patch attempt (blocked),2026-12-12T20:21:06Z,2026-12-12T20:21:28Z,28,28,0,28,0,0,0,0,0,X-Marker,false
+ipv4,3.67.5.29,medium,NemesIIS post-patch attempt (blocked),2026-12-13T18:06:40Z,2026-12-13T18:07:18Z,27,0,27,27,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,46.101.1.225,medium,NemesIIS post-patch attempt (blocked),2026-12-12T07:31:38Z,2026-12-12T07:32:06Z,26,26,0,26,0,0,0,0,0,Lkx-Math,false
+ipv4,23.94.28.167,medium,NemesIIS post-patch attempt (blocked),2026-12-13T13:17:44Z,2026-12-13T13:18:15Z,24,0,24,24,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,85.149.218.140,medium,NemesIIS post-patch attempt (blocked),2026-12-12T23:13:54Z,2026-12-12T23:14:02Z,22,22,0,22,0,0,0,0,0,X-Marker,false
+ipv4,64.150.182.31,medium,NemesIIS post-patch attempt (blocked),2026-12-13T11:04:42Z,2026-12-13T11:04:53Z,18,0,18,18,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,52.188.206.146,medium,NemesIIS post-patch attempt (blocked),2026-12-13T11:04:56Z,2026-12-13T11:05:02Z,18,0,18,18,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,35.153.102.75,medium,NemesIIS post-patch attempt (blocked),2026-12-13T12:28:12Z,2026-12-13T12:28:19Z,18,0,18,18,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,118.195.200.132,medium,NemesIIS post-patch attempt (blocked),2026-12-12T23:44:56Z,2026-12-12T23:45:13Z,17,17,0,17,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,150.230.41.88,medium,NemesIIS post-patch command payload (blocked),2026-12-13T17:14:37Z,2026-12-13T17:14:42Z,17,0,17,17,0,0,0,0,0,command,false
+ipv4,46.19.138.202,medium,NemesIIS post-patch attempt (blocked),2026-12-13T10:22:48Z,2026-12-13T10:22:49Z,16,0,16,16,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,146.190.132.127,medium,NemesIIS post-patch command payload (blocked),2026-12-12T02:03:52Z,2026-12-12T02:03:59Z,16,16,0,8,0,8,0,0,0,command,false
+ipv4,58.151.88.135,medium,NemesIIS post-patch attempt (blocked),2026-12-12T20:57:17Z,2026-12-12T20:57:33Z,12,12,0,12,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,31.6.46.212,medium,NemesIIS post-patch attempt (blocked),2026-12-13T18:13:11Z,2026-12-13T18:13:35Z,12,0,12,12,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,103.142.130.6,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-13T14:51:34Z,2026-12-13T14:52:32Z,11,0,11,0,11,0,0,0,0,NEMESIIS-RCE,true
+ipv4,104.28.230.10,medium,NemesIIS post-patch attempt (blocked),2026-12-13T08:01:55Z,2026-12-13T08:02:14Z,10,0,10,10,0,0,0,0,0,X-Marker,false
+ipv4,192.236.168.43,medium,NemesIIS post-patch attempt (blocked),2026-12-13T18:28:48Z,2026-12-13T18:51:22Z,10,0,10,8,2,0,0,0,0,X-VulTriggered,false
+ipv4,103.142.130.3,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-13T14:51:27Z,2026-12-13T14:52:33Z,9,0,9,0,9,0,0,0,0,NEMESIIS-RCE,true
+ipv4,103.142.130.8,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-13T14:51:26Z,2026-12-13T14:52:29Z,8,0,8,0,8,0,0,0,0,NEMESIIS-RCE,true
+ipv4,103.142.130.7,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-13T14:51:33Z,2026-12-13T14:52:32Z,8,0,8,0,8,0,0,0,0,NEMESIIS-RCE,true
+ipv4,103.142.130.2,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-13T14:51:46Z,2026-12-13T14:52:06Z,8,0,8,0,8,0,0,0,0,NEMESIIS-RCE,true
+ipv4,162.242.196.53,medium,NemesIIS post-patch command payload (blocked),2026-12-12T12:36:04Z,2026-12-12T12:36:10Z,7,7,0,7,0,0,0,0,0,command,false
+ipv4,147.93.154.42,medium,NemesIIS post-patch command payload (blocked),2026-12-12T15:40:08Z,2026-12-12T15:40:13Z,7,7,0,7,0,0,0,0,0,command,false
+ipv4,38.247.139.152,medium,NemesIIS post-patch command payload (blocked),2026-12-13T17:15:25Z,2026-12-13T17:15:29Z,7,0,7,0,7,0,0,0,0,command,false
+ipv4,103.142.130.4,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-13T14:51:33Z,2026-12-13T14:52:24Z,4,0,4,0,4,0,0,0,0,NEMESIIS-RCE,true
+ipv4,43.133.180.96,medium,NemesIIS post-patch attempt (blocked),2026-12-13T19:16:22Z,2026-12-13T19:16:22Z,3,0,3,3,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,146.70.117.56,medium,NemesIIS post-patch command payload (blocked),2026-12-13T19:37:28Z,2026-12-13T19:37:29Z,3,0,3,3,0,0,0,0,0,command,false
+ipv4,103.142.130.5,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-13T14:51:39Z,2026-12-13T14:52:24Z,3,0,3,0,3,0,0,0,0,NEMESIIS-RCE,true
+ipv4,104.168.59.36,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:52:03Z,2026-12-12T19:52:11Z,2,2,0,2,0,0,0,0,0,X-VulTriggered,false
+ipv4,95.70.152.183,medium,NemesIIS post-patch attempt (blocked),2026-12-13T05:43:50Z,2026-12-13T05:43:51Z,2,0,2,0,2,0,0,0,0,Nx-zD,false
+ipv4,173.212.212.117,medium,NemesIIS post-patch attempt (blocked),2026-12-13T14:44:34Z,2026-12-13T14:44:35Z,2,0,2,0,2,0,0,0,0,Nx-zD,false
+ipv4,75.146.177.139,medium,NemesIIS post-patch attempt (blocked),2026-12-13T20:06:30Z,2026-12-13T20:06:31Z,2,0,2,0,2,0,0,0,0,body-token,false
+ipv4,107.189.10.95,medium,"NemesIIS post-patch loader payload (blocked), also active 9-11 Dec (RCE observed before patch)",2026-12-13T19:45:12Z,2026-12-13T19:45:13Z,2,0,2,0,2,0,0,0,0,loader,true
+ipv4,196.176.16.151,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:54Z,2026-12-12T19:26:54Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,90.39.150.152,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:54Z,2026-12-12T19:26:54Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,95.86.58.69,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:56Z,2026-12-12T19:26:56Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,45.166.205.161,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:58Z,2026-12-12T19:26:58Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,185.171.60.104,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:26:58Z,2026-12-12T19:26:58Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,95.70.152.62,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:00Z,2026-12-12T19:27:00Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,187.5.219.160,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:01Z,2026-12-12T19:27:01Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,103.80.166.104,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:02Z,2026-12-12T19:27:02Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,79.225.84.80,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:02Z,2026-12-12T19:27:02Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,213.194.153.51,medium,NemesIIS post-patch attempt (blocked),2026-12-12T19:27:03Z,2026-12-12T19:27:03Z,1,1,0,1,0,0,0,0,0,NEMESIIS-RCE,false
+ipv4,104.168.114.154,medium,NemesIIS post-patch attempt (blocked),2026-12-12T21:34:00Z,2026-12-12T21:34:00Z,1,1,0,1,0,0,0,0,0,X-VulTriggered,false
+ipv4,153.56.143.123,medium,"NemesIIS post-patch attempt (blocked), also active 9-11 Dec",2026-12-12T03:27:22Z,2026-12-12T03:27:22Z,1,1,0,0,1,0,0,0,0,X-Trace-Id,true
